@@ -912,13 +912,7 @@
     "package_name": "com.offsong.nctjaehyun",
     "image": "https://play-lh.googleusercontent.com/F70t4EOVuCR-V39sm3JOPGlMhRYe7ozj0iP7cUzXRL3UDRqPC8TB5oAxljhiMU1CVaU=w240-h480"
   },
-  {
-    "eng": "The boyz HD Wallpaper",
-    "kor": "더보이즈 고화질 배경화면",
-    "category": "Boy Group",
-    "package_name": "com.offsong.boyz_wallpaper",
-    "image": "https://play-lh.googleusercontent.com/xrk39ed3eV5zXvZvFQecU3EkXdLMTgTq4M8-gbtO6JKZn4L-0xbNubNiCRWvKTR_EQ=w240-h480"
-  },
+
   {
     "eng": "CRAVITY Wallpaper",
     "kor": "크래비티 (CRAVITY) 고화질 배경화면",
@@ -1124,10 +1118,17 @@
   },
   {
     "eng": "SUZY HD Wallpaper & Lockscreen",
-    "kor": "수지",
+    "kor": "배우 수지 고화질 배경화면",
     "category": "Actor",
     "package_name": "com.offsong.todo",
     "image": "https://play-lh.googleusercontent.com/dxYkv1x3LJdDXf49KXpPzGqVaXumoIfKgiIXhG9CAVbAxtWU2ZtcVTImHSEIxUl9K-gc=w240-h480"
+  },
+  {
+    "eng": "KIM YOO JUNG HD Wallpaper",
+    "kor": "배우 김유정 배경화면",
+    "category": "Actor",
+    "package_name": "com.offsong.boyz_wallpaper",
+    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphaPq1C8Juop1-o0A6P27OpS-jhFuEpjo_2ZNUV5WcxkZYrVisGBnNGCK8C6QTAePJuMCgNRvBHTDbt1mTcQ-kBvgWUI92F-=w480-h960-rw"
   },
   {
     "eng": "Kim Jiwon HD Wallpaper",
@@ -1173,7 +1174,7 @@
   },
   {
     "eng": "Seolhyun Wallpaper",
-    "kor": "설현 고화질 배경화면",
+    "kor": "배우 설현 고화질 배경화면",
     "category": "Actor",
     "package_name": "com.offsong.seolhyun_wallpaper",
     "image": "https://play-lh.googleusercontent.com/xpzEV6Uhlft4j9nFhfg7crBe5ygMZirB5rdyU4bfVCB3aaefuc58awSGgixcS_KBYgIWPV4ZxNy_VsXZhYZU=w480-h960-rw"
