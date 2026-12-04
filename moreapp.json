@@ -1251,8 +1251,15 @@
     "image": "https://play-lh.googleusercontent.com/okhcoQLj1YAtK0gq7R8ztgazBsaq_aoUGoVyFqoXLnYa9ibEX_p5dZALIZtNtmdPVLrcDrtp5msJObD-lyDn5g=w240-h480"
   },
   {
+    "eng": "View Deleted Messages",
+    "kor": "카톡 삭제된 메시지 보기",
+    "category": "Productivity",
+    "package_name": "com.offsong.deletedmsg",
+    "image": "https://play-lh.googleusercontent.com/c8Yuo7zMEc0BmG_N2oqYtcqualcTijhH4Haa5w4W8VI6FkNfY_RNzOq4bF5QviomBFeMCZxa67JhkCyEHSHo=w480-h960-rw"
+  },
+  {
     "eng": "Bias Icon - Kpop Icon Changer",
-    "kor": "최애콘 - 최애 아이콘 꾸미기",
+    "kor": "아이콘 - 최애 아이콘 꾸미기",
     "category": "Productivity",
     "package_name": "com.offsong.wjsn_wallpaper",
     "image": "https://play-lh.googleusercontent.com/mnBlFH0k71Ja6u0_6qwNurgdL19dj2c7OhrLdtG5jn-RdLcqZFUNialJO81cJ4GC0TaDGG7gu4bSx_uTEeZ6mQ=w480-h960-rw"
