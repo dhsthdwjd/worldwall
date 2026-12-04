@@ -138,14 +138,7 @@
     "package_name": "com.offsong.btsquotes_noads",
     "image": "https://play-lh.googleusercontent.com/bKhCw4E3GPDEq8KU4eRoyqiZ4mm8U81ZQ--SY7wR1R7N7YjHIrSiGIccbgCrTY8Az7lqlFMmSZ-vvDxZnK25sQ=w240-h480"
   },
-  {
-    "eng": "HOSHI (SVT) HD Wallpaper",
-    "kor": "호시 (세븐틴) 고화질 배경화면 & 잠금화면",
-    "category": "Boy Group",
-    "rating": 4.3,
-    "package_name": "com.offsong.buddhismquotes",
-    "image": "https://play-lh.googleusercontent.com/4wJB-Ta1MRAYTzAGS3MFAKVxeUiVbq1TGE3aLNW3x9jLQqQyLXo0kAYX3RfVOuqXJg=w240-h480"
-  },
+
   {
     "eng": "JEONGHAN (SVT) Wallpaper",
     "kor": "정한 (세븐틴) 고화질 배경화면 & 잠금화면",
@@ -210,7 +203,21 @@
     "package_name": "com.offsong.randomlunch",
     "image": "https://play-lh.googleusercontent.com/BXqQZ4M_71qp4hUzO7mPXBenLaFhok0WrnqfseOcrCivZRh9-jWDQUiDwLNuqHYxZUj2KWX7FNnSBxLYMqq9yA=w480-h960-rw"
   },
-  
+  {
+      "eng": "MINAMI (RESCENE) Wallpaper",
+      "kor": "미나미 (리센느) 고화질 배경화면",
+     "category": "Girl Group",
+    "package_name": "com.offsong.todo",
+    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZlEWCROqmd4JWvH7kMmToOEauRrMNIRTjxf7-ExVRWl8mk_BSPzznBcnrwzykRFjXTDZ-njioEH6vSSN78WkzGxoLMZPA=w480-h960-rw"
+  },
+  {
+      "eng": "MAY (RESCENE) Wallpaper",
+      "kor": "메이 (리센느) 고화질 배경화면",
+      "category": "Girl Group",
+    "package_name": "com.offsong.buddhismquotes",
+    "image": "https://play-lh.googleusercontent.com/pcsb/AEecphZNMUJ3OysUNr0fFMfRh2NM_kvU4PxYdCYQgPsAvumO2btjpBU8Fe61qBwD6WtNmc2gQktXLh_I_va1qjC_hA7wW2nE1w=w480-h960-rw"
+  },
+ 
   {
     "eng": "AESPA Wallpaper",
     "kor": "에스파 (AESPA) 고화질 배경화면",
@@ -1115,13 +1122,6 @@
     "category": "Actor",
     "package_name": "com.offsong.loona_wallpaper",
     "image": "https://play-lh.googleusercontent.com/XbiEfPLyEU5Aapy_UvcyCvPsuigqYufV4NmcIEOblWQ1xGyfYL1KfiHYFY5LjTkgjBjf_FwTFRAMSUmUDj6_Nw=w240-h480"
-  },
-  {
-    "eng": "SUZY HD Wallpaper & Lockscreen",
-    "kor": "배우 수지 고화질 배경화면",
-    "category": "Actor",
-    "package_name": "com.offsong.todo",
-    "image": "https://play-lh.googleusercontent.com/dxYkv1x3LJdDXf49KXpPzGqVaXumoIfKgiIXhG9CAVbAxtWU2ZtcVTImHSEIxUl9K-gc=w240-h480"
   },
   {
     "eng": "KIM YOO JUNG HD Wallpaper",
