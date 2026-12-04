@@ -1,0 +1,17 @@
+{
+  "people": {
+    "svt": {
+      "events": [
+        { "id": "debut", "title": { "ko": "세븐틴 데뷔", "en": "SEVENTEEN debut" }, "y": 2015, "m": 5, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "svt_joshua": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "조슈아 생일", "en": "Joshua's birthday" }, "y": 1995, "m": 12, "d": 30, "repeat": "yearly" }
+      ]
+    }
+  },
+  "apps": {
+    "com.offsong.Eunoia_art": ["svt_joshua", "svt"]
+  }
+}
