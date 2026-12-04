@@ -2,7 +2,7 @@
   "people": {
     "svt": {
       "events": [
-        { "id": "debut", "title": { "ko": "세븐틴 데뷔", "en": "SEVENTEEN debut" }, "y": 2015, "m": 5, "d": 26, "repeat": "yearly" }
+        { "id": "debut", "title": { "ko": "세븐틴 데뷔", "en": "SEVENTEEN debut" }, "y": 2015, "m": 5, "d": 26 }
       ]
     },
     "svt_joshua": {
