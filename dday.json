@@ -244,6 +244,36 @@
       "events": [
         { "id": "birthday", "title": { "ko": "건호 생일", "en": "Keonho's birthday" }, "y": 2009, "m": 2, "d": 14, "repeat": "yearly" }
       ]
+    },
+    "astro": {
+      "events": [
+        { "id": "debut", "title": { "ko": "아스트로 데뷔", "en": "ASTRO debut" }, "y": 2016, "m": 2, "d": 23 }
+      ]
+    },
+    "astro_mj": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "MJ 생일", "en": "MJ's birthday" }, "y": 1994, "m": 3, "d": 5, "repeat": "yearly" }
+      ]
+    },
+    "astro_jinjin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "진진 생일", "en": "JinJin's birthday" }, "y": 1996, "m": 3, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "astro_eunwoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "차은우 생일", "en": "Cha Eun-woo's birthday" }, "y": 1997, "m": 3, "d": 30, "repeat": "yearly" }
+      ]
+    },
+    "astro_moonbin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "문빈 생일", "en": "Moonbin's birthday" }, "y": 1998, "m": 1, "d": 26, "repeat": "yearly", "memorial": true }
+      ]
+    },
+    "astro_sanha": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "윤산하 생일", "en": "Yoon San-ha's birthday" }, "y": 2000, "m": 3, "d": 21, "repeat": "yearly" }
+      ]
     }
   },
   "apps": {
@@ -254,6 +284,7 @@
     "com.offsong.illit_wallpaper": ["illit*"],
     "com.offsong.bogum_wallpaper": ["aespa_karina", "aespa"],
     "com.offsong.fromis9_wallpaper": ["fromis9*"],
-    "com.offsong.fancy_emoji": ["cortis*"]
+    "com.offsong.fancy_emoji": ["cortis*"],
+    "com.offsong.fontemoticon": ["astro*"]
   }
 }
