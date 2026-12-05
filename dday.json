@@ -9,9 +9,40 @@
       "events": [
         { "id": "birthday", "title": { "ko": "조슈아 생일", "en": "Joshua's birthday" }, "y": 1995, "m": 12, "d": 30, "repeat": "yearly" }
       ]
+    },
+    "rescene": {
+      "events": [
+        { "id": "debut", "title": { "ko": "리센느 데뷔", "en": "RESCENE debut" }, "y": 2024, "m": 3, "d": 26 }
+      ]
+    },
+    "rescene_woni": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "원이 생일", "en": "Woni's birthday" }, "y": 2004, "m": 5, "d": 25, "repeat": "yearly" }
+      ]
+    },
+    "rescene_liv": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리브 생일", "en": "Liv's birthday" }, "y": 2006, "m": 10, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "rescene_minami": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "미나미 생일", "en": "Minami's birthday" }, "y": 2006, "m": 11, "d": 29, "repeat": "yearly" }
+      ]
+    },
+    "rescene_may": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "메이 생일", "en": "May's birthday" }, "y": 2008, "m": 8, "d": 19, "repeat": "yearly" }
+      ]
+    },
+    "rescene_zena": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "제나 생일", "en": "Zena's birthday" }, "y": 2008, "m": 11, "d": 27, "repeat": "yearly" }
+      ]
     }
   },
   "apps": {
-    "com.offsong.Eunoia_art": ["svt_joshua", "svt"]
+    "com.offsong.Eunoia_art": ["svt_joshua", "svt"],
+    "com.offsong.Eunoia_romantic": ["rescene*"]
   }
 }
