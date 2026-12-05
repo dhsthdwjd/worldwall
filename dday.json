@@ -267,7 +267,7 @@
     },
     "astro_moonbin": {
       "events": [
-        { "id": "birthday", "title": { "ko": "문빈 생일", "en": "Moonbin's birthday" }, "y": 1998, "m": 1, "d": 26, "repeat": "yearly", "memorial": true }
+        { "id": "memorial", "title": { "ko": "문빈 기일", "en": "Remembering Moonbin" }, "y": 2023, "m": 4, "d": 19, "repeat": "yearly", "memorial": true }
       ]
     },
     "astro_sanha": {
