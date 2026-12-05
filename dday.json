@@ -39,10 +39,221 @@
       "events": [
         { "id": "birthday", "title": { "ko": "제나 생일", "en": "Zena's birthday" }, "y": 2008, "m": 11, "d": 27, "repeat": "yearly" }
       ]
+    },
+    "skz": {
+      "events": [
+        { "id": "debut", "title": { "ko": "스트레이 키즈 데뷔", "en": "Stray Kids debut" }, "y": 2018, "m": 3, "d": 25 }
+      ]
+    },
+    "skz_bangchan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "방찬 생일", "en": "Bang Chan's birthday" }, "y": 1997, "m": 10, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "skz_leeknow": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리노 생일", "en": "Lee Know's birthday" }, "y": 1998, "m": 10, "d": 25, "repeat": "yearly" }
+      ]
+    },
+    "skz_changbin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "창빈 생일", "en": "Changbin's birthday" }, "y": 1999, "m": 8, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "skz_hyunjin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "현진 생일", "en": "Hyunjin's birthday" }, "y": 2000, "m": 3, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "skz_han": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "한 생일", "en": "HAN's birthday" }, "y": 2000, "m": 9, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "skz_felix": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "필릭스 생일", "en": "Felix's birthday" }, "y": 2000, "m": 9, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "skz_seungmin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "승민 생일", "en": "Seungmin's birthday" }, "y": 2000, "m": 9, "d": 22, "repeat": "yearly" }
+      ]
+    },
+    "skz_in": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "아이엔 생일", "en": "I.N's birthday" }, "y": 2001, "m": 2, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "h2h": {
+      "events": [
+        { "id": "debut", "title": { "ko": "하츠투하츠 데뷔", "en": "Hearts2Hearts debut" }, "y": 2025, "m": 2, "d": 24 }
+      ]
+    },
+    "h2h_carmen": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "카르멘 생일", "en": "Carmen's birthday" }, "y": 2006, "m": 3, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "h2h_jiwoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지우 생일", "en": "Jiwoo's birthday" }, "y": 2006, "m": 9, "d": 7, "repeat": "yearly" }
+      ]
+    },
+    "h2h_yuha": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "유하 생일", "en": "Yuha's birthday" }, "y": 2007, "m": 4, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "h2h_stella": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "스텔라 생일", "en": "Stella's birthday" }, "y": 2007, "m": 6, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "h2h_juun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "주은 생일", "en": "Juun's birthday" }, "y": 2008, "m": 12, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "h2h_ana": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "에이나 생일", "en": "A-na's birthday" }, "y": 2008, "m": 12, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "h2h_ian": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이안 생일", "en": "Ian's birthday" }, "y": 2009, "m": 10, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "h2h_yeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "예온 생일", "en": "Ye-on's birthday" }, "y": 2010, "m": 4, "d": 19, "repeat": "yearly" }
+      ]
+    },
+    "illit": {
+      "events": [
+        { "id": "debut", "title": { "ko": "아일릿 데뷔", "en": "ILLIT debut" }, "y": 2024, "m": 3, "d": 25 }
+      ]
+    },
+    "illit_yunah": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "윤아 생일", "en": "Yunah's birthday" }, "y": 2004, "m": 1, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "illit_minju": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "민주 생일", "en": "Minju's birthday" }, "y": 2004, "m": 5, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "illit_moka": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "모카 생일", "en": "Moka's birthday" }, "y": 2004, "m": 10, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "illit_wonhee": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "원희 생일", "en": "Wonhee's birthday" }, "y": 2007, "m": 6, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "illit_iroha": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이로하 생일", "en": "Iroha's birthday" }, "y": 2008, "m": 2, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "aespa": {
+      "events": [
+        { "id": "debut", "title": { "ko": "에스파 데뷔", "en": "aespa debut" }, "y": 2020, "m": 11, "d": 17 }
+      ]
+    },
+    "aespa_karina": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "카리나 생일", "en": "Karina's birthday" }, "y": 2000, "m": 4, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "aespa_giselle": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지젤 생일", "en": "Giselle's birthday" }, "y": 2000, "m": 10, "d": 30, "repeat": "yearly" }
+      ]
+    },
+    "aespa_winter": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "윈터 생일", "en": "Winter's birthday" }, "y": 2001, "m": 1, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "aespa_ningning": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "닝닝 생일", "en": "Ningning's birthday" }, "y": 2002, "m": 10, "d": 23, "repeat": "yearly" }
+      ]
+    },
+    "fromis9": {
+      "events": [
+        { "id": "debut", "title": { "ko": "프로미스나인 데뷔", "en": "fromis_9 debut" }, "y": 2018, "m": 1, "d": 24 }
+      ]
+    },
+    "fromis9_hayoung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "하영 생일", "en": "Hayoung's birthday" }, "y": 1997, "m": 9, "d": 29, "repeat": "yearly" }
+      ]
+    },
+    "fromis9_jiwon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지원 생일", "en": "Jiwon's birthday" }, "y": 1998, "m": 3, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "fromis9_chaeyoung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "채영 생일", "en": "Chaeyoung's birthday" }, "y": 2000, "m": 5, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "fromis9_nagyung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "나경 생일", "en": "Nagyung's birthday" }, "y": 2000, "m": 6, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "fromis9_jiheon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지헌 생일", "en": "Jiheon's birthday" }, "y": 2003, "m": 4, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "cortis": {
+      "events": [
+        { "id": "debut", "title": { "ko": "코르티스 데뷔", "en": "CORTIS debut" }, "y": 2025, "m": 8, "d": 18 }
+      ]
+    },
+    "cortis_james": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "제임스 생일", "en": "James's birthday" }, "y": 2005, "m": 10, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "cortis_juhoon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "주훈 생일", "en": "Juhoon's birthday" }, "y": 2008, "m": 1, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "cortis_martin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "마틴 생일", "en": "Martin's birthday" }, "y": 2008, "m": 3, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "cortis_seonghyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "성현 생일", "en": "Seonghyeon's birthday" }, "y": 2009, "m": 1, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "cortis_keonho": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "건호 생일", "en": "Keonho's birthday" }, "y": 2009, "m": 2, "d": 14, "repeat": "yearly" }
+      ]
     }
   },
   "apps": {
     "com.offsong.Eunoia_art": ["svt_joshua", "svt"],
-    "com.offsong.Eunoia_romantic": ["rescene*"]
+    "com.offsong.Eunoia_romantic": ["rescene*"],
+    "com.offsong.skz_wallpaper": ["skz*"],
+    "com.offsong.weeekly_wallpaper": ["h2h*"],
+    "com.offsong.illit_wallpaper": ["illit*"],
+    "com.offsong.bogum_wallpaper": ["aespa_karina", "aespa"],
+    "com.offsong.fromis9_wallpaper": ["fromis9*"],
+    "com.offsong.fancy_emoji": ["cortis*"]
   }
 }
