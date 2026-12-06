@@ -274,6 +274,360 @@
       "events": [
         { "id": "birthday", "title": { "ko": "윤산하 생일", "en": "Yoon San-ha's birthday" }, "y": 2000, "m": 3, "d": 21, "repeat": "yearly" }
       ]
+    },
+    "ive": {
+      "events": [
+        { "id": "debut", "title": { "ko": "아이브 데뷔", "en": "IVE debut" }, "y": 2021, "m": 12, "d": 1 }
+      ]
+    },
+    "ive_yujin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "안유진 생일", "en": "Yujin's birthday" }, "y": 2003, "m": 9, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "ive_gaeul": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "가을 생일", "en": "Gaeul's birthday" }, "y": 2002, "m": 9, "d": 24, "repeat": "yearly" }
+      ]
+    },
+    "ive_rei": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "레이 생일", "en": "Rei's birthday" }, "y": 2004, "m": 2, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "ive_wonyoung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
+      ]
+    },
+    "ive_liz": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리즈 생일", "en": "Liz's birthday" }, "y": 2004, "m": 11, "d": 21, "repeat": "yearly" }
+      ]
+    },
+    "ive_leeseo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이서 생일", "en": "Leeseo's birthday" }, "y": 2007, "m": 2, "d": 21, "repeat": "yearly" }
+      ]
+    },
+    "twice": {
+      "events": [
+        { "id": "debut", "title": { "ko": "트와이스 데뷔", "en": "TWICE debut" }, "y": 2015, "m": 10, "d": 20 }
+      ]
+    },
+    "twice_nayeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "나연 생일", "en": "Nayeon's birthday" }, "y": 1995, "m": 9, "d": 22, "repeat": "yearly" },
+        { "id": "solo", "title": { "ko": "나연 솔로 데뷔", "en": "Nayeon solo debut" }, "y": 2022, "m": 6, "d": 24 }
+      ]
+    },
+    "lyw": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "임영웅 생일", "en": "Lim Young-woong's birthday" }, "y": 1991, "m": 6, "d": 16, "repeat": "yearly" },
+        { "id": "debut", "title": { "ko": "임영웅 데뷔", "en": "Lim Young-woong debut" }, "y": 2016, "m": 8, "d": 8 }
+      ]
+    },
+    "babymonster": {
+      "events": [
+        { "id": "debut", "title": { "ko": "베이비몬스터 데뷔", "en": "BABYMONSTER debut" }, "y": 2024, "m": 4, "d": 1 }
+      ]
+    },
+    "babymonster_ruka": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "루카 생일", "en": "Ruka's birthday" }, "y": 2002, "m": 3, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "babymonster_pharita": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "파리타 생일", "en": "Pharita's birthday" }, "y": 2005, "m": 8, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "babymonster_asa": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "아사 생일", "en": "Asa's birthday" }, "y": 2006, "m": 4, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "babymonster_ahyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "아현 생일", "en": "Ahyeon's birthday" }, "y": 2007, "m": 4, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "babymonster_rami": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "라미 생일", "en": "Rami's birthday" }, "y": 2007, "m": 10, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "babymonster_rora": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "로라 생일", "en": "Rora's birthday" }, "y": 2008, "m": 8, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "babymonster_chiquita": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "치키타 생일", "en": "Chiquita's birthday" }, "y": 2009, "m": 2, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "katseye": {
+      "events": [
+        { "id": "debut", "title": { "ko": "캣츠아이 데뷔", "en": "KATSEYE debut" }, "y": 2024, "m": 6, "d": 28 }
+      ]
+    },
+    "katseye_manon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "마농 생일", "en": "Manon's birthday" }, "y": 2002, "m": 6, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "katseye_sophia": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "소피아 생일", "en": "Sophia's birthday" }, "y": 2002, "m": 12, "d": 31, "repeat": "yearly" }
+      ]
+    },
+    "katseye_daniela": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "다니엘라 생일", "en": "Daniela's birthday" }, "y": 2004, "m": 7, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "katseye_lara": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "라라 생일", "en": "Lara's birthday" }, "y": 2005, "m": 11, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "katseye_megan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "메간 생일", "en": "Megan's birthday" }, "y": 2006, "m": 2, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "katseye_yoonchae": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "윤채 생일", "en": "Yoonchae's birthday" }, "y": 2007, "m": 12, "d": 6, "repeat": "yearly" }
+      ]
+    },
+    "enhypen": {
+      "events": [
+        { "id": "debut", "title": { "ko": "엔하이픈 데뷔", "en": "ENHYPEN debut" }, "y": 2020, "m": 11, "d": 30 }
+      ]
+    },
+    "enhypen_heeseung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "희승 생일", "en": "Heeseung's birthday" }, "y": 2001, "m": 10, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "enhypen_jay": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "제이 생일", "en": "Jay's birthday" }, "y": 2002, "m": 4, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "enhypen_jake": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "제이크 생일", "en": "Jake's birthday" }, "y": 2002, "m": 11, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "enhypen_sunghoon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "성훈 생일", "en": "Sunghoon's birthday" }, "y": 2002, "m": 12, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "enhypen_sunoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "선우 생일", "en": "Sunoo's birthday" }, "y": 2003, "m": 6, "d": 24, "repeat": "yearly" }
+      ]
+    },
+    "enhypen_jungwon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "정원 생일", "en": "Jungwon's birthday" }, "y": 2004, "m": 2, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "enhypen_niki": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "니키 생일", "en": "Ni-ki's birthday" }, "y": 2005, "m": 12, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "ateez": {
+      "events": [
+        { "id": "debut", "title": { "ko": "에이티즈 데뷔", "en": "ATEEZ debut" }, "y": 2018, "m": 10, "d": 24 }
+      ]
+    },
+    "ateez_hongjoong": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "홍중 생일", "en": "Hongjoong's birthday" }, "y": 1998, "m": 11, "d": 7, "repeat": "yearly" }
+      ]
+    },
+    "ateez_seonghwa": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "성화 생일", "en": "Seonghwa's birthday" }, "y": 1998, "m": 4, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "ateez_yunho": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "윤호 생일", "en": "Yunho's birthday" }, "y": 1999, "m": 3, "d": 23, "repeat": "yearly" }
+      ]
+    },
+    "ateez_yeosang": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "여상 생일", "en": "Yeosang's birthday" }, "y": 1999, "m": 6, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "ateez_san": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "산 생일", "en": "San's birthday" }, "y": 1999, "m": 7, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "ateez_mingi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "민기 생일", "en": "Mingi's birthday" }, "y": 1999, "m": 8, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "ateez_wooyoung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "우영 생일", "en": "Wooyoung's birthday" }, "y": 1999, "m": 11, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "ateez_jongho": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "종호 생일", "en": "Jongho's birthday" }, "y": 2000, "m": 10, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "txt": {
+      "events": [
+        { "id": "debut", "title": { "ko": "투바투 데뷔", "en": "TXT debut" }, "y": 2019, "m": 3, "d": 4 }
+      ]
+    },
+    "txt_soobin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "수빈 생일", "en": "Soobin's birthday" }, "y": 2000, "m": 12, "d": 5, "repeat": "yearly" }
+      ]
+    },
+    "txt_yeonjun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "연준 생일", "en": "Yeonjun's birthday" }, "y": 1999, "m": 9, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "txt_beomgyu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "범규 생일", "en": "Beomgyu's birthday" }, "y": 2001, "m": 3, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "txt_taehyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "태현 생일", "en": "Taehyun's birthday" }, "y": 2002, "m": 2, "d": 5, "repeat": "yearly" }
+      ]
+    },
+    "txt_hueningkai": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "휴닝카이 생일", "en": "Huening Kai's birthday" }, "y": 2002, "m": 8, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "taylor": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "테일러 스위프트 생일", "en": "Taylor Swift's birthday" }, "y": 1989, "m": 12, "d": 13, "repeat": "yearly" },
+        { "id": "debut", "title": { "ko": "테일러 스위프트 데뷔", "en": "Taylor Swift debut" }, "y": 2006, "m": 6, "d": 19 }
+      ]
+    },
+    "tws": {
+      "events": [
+        { "id": "debut", "title": { "ko": "투어스 데뷔", "en": "TWS debut" }, "y": 2024, "m": 1, "d": 22 }
+      ]
+    },
+    "tws_shinyu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "신유 생일", "en": "Shinyu's birthday" }, "y": 2003, "m": 11, "d": 7, "repeat": "yearly" }
+      ]
+    },
+    "tws_dohoon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "도훈 생일", "en": "Dohoon's birthday" }, "y": 2005, "m": 1, "d": 30, "repeat": "yearly" }
+      ]
+    },
+    "tws_youngjae": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "영재 생일", "en": "Youngjae's birthday" }, "y": 2005, "m": 5, "d": 31, "repeat": "yearly" }
+      ]
+    },
+    "tws_hanjin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "한진 생일", "en": "Hanjin's birthday" }, "y": 2006, "m": 1, "d": 5, "repeat": "yearly" }
+      ]
+    },
+    "tws_jihoon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지훈 생일", "en": "Jihoon's birthday" }, "y": 2006, "m": 3, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "tws_kyungmin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "경민 생일", "en": "Kyungmin's birthday" }, "y": 2007, "m": 10, "d": 2, "repeat": "yearly" }
+      ]
+    },
+    "svt_scoups": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "에스쿱스 생일", "en": "S.Coups's birthday" }, "y": 1995, "m": 8, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "svt_jeonghan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "정한 생일", "en": "Jeonghan's birthday" }, "y": 1995, "m": 10, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "svt_jun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "준 생일", "en": "Jun's birthday" }, "y": 1996, "m": 6, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "svt_hoshi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "호시 생일", "en": "Hoshi's birthday" }, "y": 1996, "m": 6, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "svt_wonwoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "원우 생일", "en": "Wonwoo's birthday" }, "y": 1996, "m": 7, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "svt_woozi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "우지 생일", "en": "Woozi's birthday" }, "y": 1996, "m": 11, "d": 22, "repeat": "yearly" }
+      ]
+    },
+    "svt_dk": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "도겸 생일", "en": "DK's birthday" }, "y": 1997, "m": 2, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "svt_mingyu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "민규 생일", "en": "Mingyu's birthday" }, "y": 1997, "m": 4, "d": 6, "repeat": "yearly" }
+      ]
+    },
+    "svt_the8": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "디에잇 생일", "en": "THE 8's birthday" }, "y": 1997, "m": 11, "d": 7, "repeat": "yearly" }
+      ]
+    },
+    "svt_seungkwan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "승관 생일", "en": "Seungkwan's birthday" }, "y": 1998, "m": 1, "d": 16, "repeat": "yearly" }
+      ]
+    },
+    "svt_vernon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "버논 생일", "en": "Vernon's birthday" }, "y": 1998, "m": 2, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "svt_dino": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "디노 생일", "en": "Dino's birthday" }, "y": 1999, "m": 2, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "sailormoon": {
+      "events": [
+        { "id": "manga", "title": { "ko": "세일러문 연재 시작", "en": "Sailor Moon manga debut" }, "y": 1991, "m": 12, "d": 28 },
+        { "id": "anime", "title": { "ko": "세일러문 애니 첫 방송", "en": "Sailor Moon anime premiere" }, "y": 1992, "m": 3, "d": 7 }
+      ]
+    },
+    "eva": {
+      "events": [
+        { "id": "anime", "title": { "ko": "에반게리온 첫 방송", "en": "Evangelion premiere" }, "y": 1995, "m": 10, "d": 4 }
+      ]
     }
   },
   "apps": {
@@ -285,6 +639,21 @@
     "com.offsong.bogum_wallpaper": ["aespa_karina", "aespa"],
     "com.offsong.fromis9_wallpaper": ["fromis9*"],
     "com.offsong.fancy_emoji": ["cortis*"],
-    "com.offsong.fontemoticon": ["astro*"]
+    "com.offsong.fontemoticon": ["astro*"],
+    "com.offsong.sailor_wallpaper": ["sailormoon"],
+    "com.offsong.mirae_wallpaper": ["ive*"],
+    "com.offsong.in_wallpaper": ["eva"],
+    "com.offsong.nayeon_wallpaper": ["twice_nayeon", "twice"],
+    "com.offsong.hero_wallpaper": ["lyw"],
+    "com.offsong.btsquotes": ["babymonster*"],
+    "com.offsong.enhypen": ["enhypen*"],
+    "com.offsong.monsta_wallpaper": ["illit_wonhee", "illit"],
+    "com.offsong.ateez_wallpaper": ["ateez*"],
+    "com.offsong.aespa": ["aespa*"],
+    "com.offsong.hyoseop_wallpaper": ["katseye*"],
+    "com.offsong.txtpaper": ["txt*"],
+    "com.offsong.randomlovebooks": ["taylor"],
+    "com.offsong.sleep_sound": ["tws*"],
+    "com.offsong.seventeen_wallpaper": ["svt*"]
   }
 }
