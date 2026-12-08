@@ -295,6 +295,36 @@
         { "id": "birthday", "title": { "ko": "레이 생일", "en": "Rei's birthday" }, "y": 2004, "m": 2, "d": 3, "repeat": "yearly" }
       ]
     },
+    "lsf": {
+      "events": [
+        { "id": "debut", "title": { "ko": "르세라핌 데뷔", "en": "LE SSERAFIM debut" }, "y": 2022, "m": 5, "d": 2 }
+      ]
+    },
+    "lsf_chaewon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김채원 생일", "en": "Chaewon's birthday" }, "y": 2000, "m": 8, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "lsf_sakura": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "사쿠라 생일", "en": "Sakura's birthday" }, "y": 1998, "m": 3, "d": 19, "repeat": "yearly" }
+      ]
+    },
+    "lsf_yunjin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "허윤진 생일", "en": "Yunjin's birthday" }, "y": 2001, "m": 10, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "lsf_kazuha": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "카즈하 생일", "en": "Kazuha's birthday" }, "y": 2003, "m": 8, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "lsf_eunchae": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "홍은채 생일", "en": "Eunchae's birthday" }, "y": 2006, "m": 11, "d": 10, "repeat": "yearly" }
+      ]
+    },
     "ive_wonyoung": {
       "events": [
         { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
@@ -650,6 +680,7 @@
     "com.offsong.monsta_wallpaper": ["illit_wonhee", "illit"],
     "com.offsong.ateez_wallpaper": ["ateez*"],
     "com.offsong.aespa": ["aespa*"],
+    "com.offsong.Eunoia_friendship": ["lsf_chaewon", "lsf"],
     "com.offsong.hyoseop_wallpaper": ["katseye*"],
     "com.offsong.txtpaper": ["txt*"],
     "com.offsong.randomlovebooks": ["taylor"],
