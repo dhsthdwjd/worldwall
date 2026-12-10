@@ -325,6 +325,88 @@
         { "id": "birthday", "title": { "ko": "홍은채 생일", "en": "Eunchae's birthday" }, "y": 2006, "m": 11, "d": 10, "repeat": "yearly" }
       ]
     },
+    "twice_jeongyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "정연 생일", "en": "Jeongyeon's birthday" }, "y": 1996, "m": 11, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "twice_momo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "모모 생일", "en": "Momo's birthday" }, "y": 1996, "m": 11, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "twice_sana": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "사나 생일", "en": "Sana's birthday" }, "y": 1996, "m": 12, "d": 29, "repeat": "yearly" }
+      ]
+    },
+    "twice_jihyo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지효 생일", "en": "Jihyo's birthday" }, "y": 1997, "m": 2, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "twice_mina": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "미나 생일", "en": "Mina's birthday" }, "y": 1997, "m": 3, "d": 24, "repeat": "yearly" }
+      ]
+    },
+    "twice_dahyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "다현 생일", "en": "Dahyun's birthday" }, "y": 1998, "m": 5, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "twice_chaeyoung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "채영 생일", "en": "Chaeyoung's birthday" }, "y": 1999, "m": 4, "d": 23, "repeat": "yearly" }
+      ]
+    },
+    "twice_tzuyu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "쯔위 생일", "en": "Tzuyu's birthday" }, "y": 1999, "m": 6, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "snsd": {
+      "events": [
+        { "id": "debut", "title": { "ko": "소녀시대 데뷔", "en": "Girls' Generation debut" }, "y": 2007, "m": 8, "d": 5 }
+      ]
+    },
+    "taeyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "태연 생일", "en": "Taeyeon's birthday" }, "y": 1989, "m": 3, "d": 9, "repeat": "yearly" },
+        { "id": "solo_debut", "title": { "ko": "태연 솔로 데뷔", "en": "Taeyeon solo debut" }, "y": 2015, "m": 10, "d": 7 }
+      ]
+    },
+    "bws": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "변우석 생일", "en": "Byeon Woo-seok's birthday" }, "y": 1991, "m": 10, "d": 31, "repeat": "yearly" }
+      ]
+    },
+    "cha_eunwoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "차은우 생일", "en": "Cha Eun-woo's birthday" }, "y": 1997, "m": 3, "d": 30, "repeat": "yearly" }
+      ]
+    },
+    "nmixx": {
+      "events": [
+        { "id": "debut", "title": { "ko": "엔믹스 데뷔", "en": "NMIXX debut" }, "y": 2022, "m": 2, "d": 22 }
+      ]
+    },
+    "nmixx_sullyoon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "설윤 생일", "en": "Sullyoon's birthday" }, "y": 2004, "m": 1, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "gyj": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "고윤정 생일", "en": "Go Youn-jung's birthday" }, "y": 1996, "m": 4, "d": 22, "repeat": "yearly" }
+      ]
+    },
+    "iu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "아이유 생일", "en": "IU's birthday" }, "y": 1993, "m": 5, "d": 16, "repeat": "yearly" },
+        { "id": "debut", "title": { "ko": "아이유 데뷔", "en": "IU debut" }, "y": 2008, "m": 9, "d": 18 }
+      ]
+    },
     "ive_wonyoung": {
       "events": [
         { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
@@ -680,6 +762,21 @@
     "com.offsong.monsta_wallpaper": ["illit_wonhee", "illit"],
     "com.offsong.ateez_wallpaper": ["ateez*"],
     "com.offsong.aespa": ["aespa*"],
+    "com.offsong.twice": ["twice*"],
+    "com.offsong.taeyeon_wallpaper": ["taeyeon", "snsd"],
+    "com.offsong.Eunoia_success": ["bws"],
+    "com.offsong.joohyuk_wallpaper": ["aespa_winter", "aespa"],
+    "com.offsong.eunwoo_wallpaper": ["cha_eunwoo"],
+    "com.offsong.themetodo6": ["h2h_ian", "h2h"],
+    "com.offsong.gifs_blackpink": ["nmixx_sullyoon", "nmixx"],
+    "com.offsong.shinhye_wallpaper": ["gyj"],
+    "com.offsong.wonyoung_wallpaper": ["ive_wonyoung", "ive"],
+    "com.offsong.dreamcatcher_wallpaper": ["rescene_woni", "rescene"],
+    "com.offsong.Eunoia_dreams": ["fromis9_jiheon", "fromis9"],
+    "com.offsong.coloring_animal": ["txt_yeonjun", "txt"],
+    "com.offsong.iuquote": ["iu"],
+    "com.offsong.sana_wallpaper": ["twice_sana", "twice"],
+    "com.offsong.JUNGKOOKQUOTE": ["illit_minju", "illit"],
     "com.offsong.Eunoia_friendship": ["lsf_chaewon", "lsf"],
     "com.offsong.hyoseop_wallpaper": ["katseye*"],
     "com.offsong.txtpaper": ["txt*"],
