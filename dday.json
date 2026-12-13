@@ -567,6 +567,89 @@
         { "id": "birthday", "title": { "ko": "민지 생일", "en": "Minji's birthday" }, "y": 2004, "m": 5, "d": 7, "repeat": "yearly" }
       ]
     },
+    "sgi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "송가인 생일", "en": "Song Ga-in's birthday" }, "y": 1986, "m": 12, "d": 26, "repeat": "yearly" },
+        { "id": "debut", "title": { "ko": "송가인 데뷔", "en": "Song Ga-in debut" }, "y": 2012, "m": 10, "d": 12 }
+      ]
+    },
+    "stayc": {
+      "events": [
+        { "id": "debut", "title": { "ko": "스테이씨 데뷔", "en": "STAYC debut" }, "y": 2020, "m": 11, "d": 12 }
+      ]
+    },
+    "stayc_sumin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "수민 생일", "en": "Sumin's birthday" }, "y": 2001, "m": 3, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "stayc_sieun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "시은 생일", "en": "Sieun's birthday" }, "y": 2001, "m": 8, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "stayc_isa": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "아이사 생일", "en": "Isa's birthday" }, "y": 2002, "m": 1, "d": 23, "repeat": "yearly" }
+      ]
+    },
+    "stayc_seeun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "세은 생일", "en": "Seeun's birthday" }, "y": 2003, "m": 6, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "stayc_yoon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "윤 생일", "en": "Yoon's birthday" }, "y": 2004, "m": 4, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "stayc_j": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "재이 생일", "en": "J's birthday" }, "y": 2004, "m": 12, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "meovv": {
+      "events": [
+        { "id": "debut", "title": { "ko": "미야오 데뷔", "en": "MEOVV debut" }, "y": 2024, "m": 9, "d": 6 }
+      ]
+    },
+    "meovv_sooin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "수인 생일", "en": "Sooin's birthday" }, "y": 2005, "m": 4, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "meovv_gawon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "가원 생일", "en": "Gawon's birthday" }, "y": 2005, "m": 4, "d": 27, "repeat": "yearly" }
+      ]
+    },
+    "meovv_anna": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "안나 생일", "en": "Anna's birthday" }, "y": 2005, "m": 11, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "meovv_narin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "나린 생일", "en": "Narin's birthday" }, "y": 2007, "m": 8, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "meovv_ella": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "엘라 생일", "en": "Ella's birthday" }, "y": 2008, "m": 12, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "jdw": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "정동원 생일", "en": "Jeong Dong-won's birthday" }, "y": 2007, "m": 3, "d": 19, "repeat": "yearly" },
+        { "id": "debut", "title": { "ko": "정동원 솔로 데뷔", "en": "Jeong Dong-won solo debut" }, "y": 2019, "m": 12, "d": 18 }
+      ]
+    },
+    "yena": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "최예나 생일", "en": "Choi Yena's birthday" }, "y": 1999, "m": 9, "d": 29, "repeat": "yearly" },
+        { "id": "solo_debut", "title": { "ko": "최예나 솔로 데뷔", "en": "Choi Yena solo debut" }, "y": 2022, "m": 1, "d": 17 }
+      ]
+    },
     "ive_wonyoung": {
       "events": [
         { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
@@ -922,6 +1005,13 @@
     "com.offsong.monsta_wallpaper": ["illit_wonhee", "illit"],
     "com.offsong.ateez_wallpaper": ["ateez*"],
     "com.offsong.aespa": ["aespa*"],
+    "com.offsong.song_wallpaper": ["sgi"],
+    "com.offsong.stayc_wallpaper": ["stayc*"],
+    "com.offsong.mind_test": ["meovv*"],
+    "com.offsong.kangmina": ["jdw"],
+    "com.offsong.parkgoon_wallpaper": ["yena"],
+    "com.offsong.jujihoon_wallpaper": ["ive_leeseo", "ive"],
+    "com.offsong.Eunoia_motivational": ["fromis9_hayoung", "fromis9"],
     "com.offsong.daniel_wallpaper": ["blackpink*"],
     "com.offsong.nctjaehyun": ["bnd*"],
     "com.offsong.hiy_wallpaper": ["hiy"],
