@@ -407,6 +407,166 @@
         { "id": "debut", "title": { "ko": "아이유 데뷔", "en": "IU debut" }, "y": 2008, "m": 9, "d": 18 }
       ]
     },
+    "blackpink": {
+      "events": [
+        { "id": "debut", "title": { "ko": "블랙핑크 데뷔", "en": "BLACKPINK debut" }, "y": 2016, "m": 8, "d": 8 }
+      ]
+    },
+    "blackpink_jisoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지수 생일", "en": "Jisoo's birthday" }, "y": 1995, "m": 1, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "blackpink_jennie": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "제니 생일", "en": "Jennie's birthday" }, "y": 1996, "m": 1, "d": 16, "repeat": "yearly" }
+      ]
+    },
+    "blackpink_rose": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "로제 생일", "en": "Rosé's birthday" }, "y": 1997, "m": 2, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "blackpink_lisa": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리사 생일", "en": "Lisa's birthday" }, "y": 1997, "m": 3, "d": 27, "repeat": "yearly" }
+      ]
+    },
+    "bnd": {
+      "events": [
+        { "id": "debut", "title": { "ko": "보이넥스트도어 데뷔", "en": "BOYNEXTDOOR debut" }, "y": 2023, "m": 5, "d": 30 }
+      ]
+    },
+    "bnd_sungho": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "성호 생일", "en": "Sungho's birthday" }, "y": 2003, "m": 9, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "bnd_riwoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리우 생일", "en": "Riwoo's birthday" }, "y": 2003, "m": 10, "d": 22, "repeat": "yearly" }
+      ]
+    },
+    "bnd_jaehyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "재현 생일", "en": "Jaehyun's birthday" }, "y": 2003, "m": 12, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "bnd_taesan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "태산 생일", "en": "Taesan's birthday" }, "y": 2004, "m": 8, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "bnd_leehan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이한 생일", "en": "Leehan's birthday" }, "y": 2004, "m": 10, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "bnd_woonhak": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "운학 생일", "en": "Woonhak's birthday" }, "y": 2006, "m": 11, "d": 29, "repeat": "yearly" }
+      ]
+    },
+    "hiy": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "황인엽 생일", "en": "Hwang In-youp's birthday" }, "y": 1991, "m": 1, "d": 19, "repeat": "yearly" }
+      ]
+    },
+    "nmixx_lily": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "릴리 생일", "en": "Lily's birthday" }, "y": 2002, "m": 10, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "nmixx_haewon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "해원 생일", "en": "Haewon's birthday" }, "y": 2003, "m": 2, "d": 25, "repeat": "yearly" }
+      ]
+    },
+    "nmixx_bae": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "배이 생일", "en": "Bae's birthday" }, "y": 2004, "m": 12, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "nmixx_jiwoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지우 생일", "en": "Jiwoo's birthday" }, "y": 2005, "m": 4, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "nmixx_kyujin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "규진 생일", "en": "Kyujin's birthday" }, "y": 2006, "m": 5, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "itzy": {
+      "events": [
+        { "id": "debut", "title": { "ko": "있지 데뷔", "en": "ITZY debut" }, "y": 2019, "m": 2, "d": 12 }
+      ]
+    },
+    "itzy_yeji": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "예지 생일", "en": "Yeji's birthday" }, "y": 2000, "m": 5, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "itzy_lia": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리아 생일", "en": "Lia's birthday" }, "y": 2000, "m": 7, "d": 21, "repeat": "yearly" }
+      ]
+    },
+    "itzy_ryujin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "류진 생일", "en": "Ryujin's birthday" }, "y": 2001, "m": 4, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "itzy_chaeryeong": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "채령 생일", "en": "Chaeryeong's birthday" }, "y": 2001, "m": 6, "d": 5, "repeat": "yearly" }
+      ]
+    },
+    "itzy_yuna": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "유나 생일", "en": "Yuna's birthday" }, "y": 2003, "m": 12, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "kiiikiii": {
+      "events": [
+        { "id": "debut", "title": { "ko": "키키 데뷔", "en": "KiiiKiii debut" }, "y": 2025, "m": 3, "d": 24 }
+      ]
+    },
+    "kiiikiii_jiyu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지유 생일", "en": "Jiyu's birthday" }, "y": 2006, "m": 5, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "kiiikiii_leesol": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이솔 생일", "en": "Leesol's birthday" }, "y": 2005, "m": 9, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "kiiikiii_sui": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "수이 생일", "en": "Sui's birthday" }, "y": 2006, "m": 4, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "kiiikiii_haum": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "하음 생일", "en": "Haum's birthday" }, "y": 2006, "m": 11, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "kiiikiii_kya": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "키야 생일", "en": "Kya's birthday" }, "y": 2010, "m": 12, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "newjeans": {
+      "events": [
+        { "id": "debut", "title": { "ko": "뉴진스 데뷔", "en": "NewJeans debut" }, "y": 2022, "m": 7, "d": 22 }
+      ]
+    },
+    "newjeans_minji": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "민지 생일", "en": "Minji's birthday" }, "y": 2004, "m": 5, "d": 7, "repeat": "yearly" }
+      ]
+    },
     "ive_wonyoung": {
       "events": [
         { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
@@ -762,6 +922,17 @@
     "com.offsong.monsta_wallpaper": ["illit_wonhee", "illit"],
     "com.offsong.ateez_wallpaper": ["ateez*"],
     "com.offsong.aespa": ["aespa*"],
+    "com.offsong.daniel_wallpaper": ["blackpink*"],
+    "com.offsong.nctjaehyun": ["bnd*"],
+    "com.offsong.hiy_wallpaper": ["hiy"],
+    "com.offsong.changewallpaper": ["rescene_zena", "rescene"],
+    "com.offsong.sudoku_game": ["illit_moka", "illit"],
+    "com.offsong.nmixx_wallpaper": ["nmixx*"],
+    "com.offsong.itzy": ["itzy*"],
+    "com.offsong.allani_wallpaper": ["skz_hyunjin", "skz"],
+    "com.offsong.kayoung_wallpaper": ["kiiikiii*"],
+    "com.offsong.bae173paper": ["ive_liz", "ive"],
+    "com.offsong.minji_wallpaper": ["newjeans_minji", "newjeans"],
     "com.offsong.twice": ["twice*"],
     "com.offsong.taeyeon_wallpaper": ["taeyeon", "snsd"],
     "com.offsong.Eunoia_success": ["bws"],
