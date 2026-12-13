@@ -650,6 +650,301 @@
         { "id": "solo_debut", "title": { "ko": "최예나 솔로 데뷔", "en": "Choi Yena solo debut" }, "y": 2022, "m": 1, "d": 17 }
       ]
     },
+    "idle": {
+      "events": [
+        {"id": "idle_debut", "title": {"ko": "아이들 데뷔", "en": "i-dle Debut"}, "y": 2018, "m": 5, "d": 2, "repeat": "yearly"}
+      ]
+    },
+    "idle_miyeon": {
+      "events": [
+        {"id": "idle_miyeon_birthday", "title": {"ko": "미연 생일", "en": "Miyeon's Birthday"}, "y": 1997, "m": 1, "d": 31, "repeat": "yearly"}
+      ]
+    },
+    "idle_minnie": {
+      "events": [
+        {"id": "idle_minnie_birthday", "title": {"ko": "민니 생일", "en": "Minnie's Birthday"}, "y": 1997, "m": 10, "d": 23, "repeat": "yearly"}
+      ]
+    },
+    "idle_soyeon": {
+      "events": [
+        {"id": "idle_soyeon_birthday", "title": {"ko": "소연 생일", "en": "Soyeon's Birthday"}, "y": 1998, "m": 8, "d": 26, "repeat": "yearly"}
+      ]
+    },
+    "idle_yuqi": {
+      "events": [
+        {"id": "idle_yuqi_birthday", "title": {"ko": "우기 생일", "en": "Yuqi's Birthday"}, "y": 1999, "m": 9, "d": 23, "repeat": "yearly"}
+      ]
+    },
+    "idle_shuhua": {
+      "events": [
+        {"id": "idle_shuhua_birthday", "title": {"ko": "슈화 생일", "en": "Shuhua's Birthday"}, "y": 2000, "m": 1, "d": 6, "repeat": "yearly"}
+      ]
+    },
+    "kiof": {
+      "events": [
+        {"id": "kiof_debut", "title": {"ko": "키스오브라이프 데뷔", "en": "KISS OF LIFE Debut"}, "y": 2023, "m": 7, "d": 5, "repeat": "yearly"}
+      ]
+    },
+    "kiof_julie": {
+      "events": [
+        {"id": "kiof_julie_birthday", "title": {"ko": "쥴리 생일", "en": "Julie's Birthday"}, "y": 2000, "m": 3, "d": 29, "repeat": "yearly"}
+      ]
+    },
+    "kiof_natty": {
+      "events": [
+        {"id": "kiof_natty_birthday", "title": {"ko": "나띠 생일", "en": "Natty's Birthday"}, "y": 2002, "m": 5, "d": 30, "repeat": "yearly"}
+      ]
+    },
+    "kiof_belle": {
+      "events": [
+        {"id": "kiof_belle_birthday", "title": {"ko": "벨 생일", "en": "Belle's Birthday"}, "y": 2004, "m": 3, "d": 20, "repeat": "yearly"}
+      ]
+    },
+    "kiof_haneul": {
+      "events": [
+        {"id": "kiof_haneul_birthday", "title": {"ko": "하늘 생일", "en": "Haneul's Birthday"}, "y": 2005, "m": 5, "d": 25, "repeat": "yearly"}
+      ]
+    },
+    "izna": {
+      "events": [
+        {"id": "izna_debut", "title": {"ko": "이즈나 데뷔", "en": "izna Debut"}, "y": 2024, "m": 11, "d": 25, "repeat": "yearly"}
+      ]
+    },
+    "izna_mai": {
+      "events": [
+        {"id": "izna_mai_birthday", "title": {"ko": "마이 생일", "en": "Mai's Birthday"}, "y": 2004, "m": 10, "d": 28, "repeat": "yearly"}
+      ]
+    },
+    "izna_jeemin": {
+      "events": [
+        {"id": "izna_jeemin_birthday", "title": {"ko": "방지민 생일", "en": "Bang Jeemin's Birthday"}, "y": 2005, "m": 5, "d": 8, "repeat": "yearly"}
+      ]
+    },
+    "izna_koko": {
+      "events": [
+        {"id": "izna_koko_birthday", "title": {"ko": "코코 생일", "en": "Koko's Birthday"}, "y": 2006, "m": 11, "d": 14, "repeat": "yearly"}
+      ]
+    },
+    "izna_sarang": {
+      "events": [
+        {"id": "izna_sarang_birthday", "title": {"ko": "유사랑 생일", "en": "Ryu Sarang's Birthday"}, "y": 2007, "m": 4, "d": 18, "repeat": "yearly"}
+      ]
+    },
+    "izna_jungeun": {
+      "events": [
+        {"id": "izna_jungeun_birthday", "title": {"ko": "최정은 생일", "en": "Choi Jungeun's Birthday"}, "y": 2007, "m": 8, "d": 4, "repeat": "yearly"}
+      ]
+    },
+    "izna_saebi": {
+      "events": [
+        {"id": "izna_saebi_birthday", "title": {"ko": "정세비 생일", "en": "Jeong Saebi's Birthday"}, "y": 2008, "m": 1, "d": 22, "repeat": "yearly"}
+      ]
+    },
+    "riize": {
+      "events": [
+        {"id": "riize_debut", "title": {"ko": "라이즈 데뷔", "en": "RIIZE Debut"}, "y": 2023, "m": 9, "d": 4, "repeat": "yearly"}
+      ]
+    },
+    "riize_shotaro": {
+      "events": [
+        {"id": "riize_shotaro_birthday", "title": {"ko": "쇼타로 생일", "en": "Shotaro's Birthday"}, "y": 2000, "m": 11, "d": 25, "repeat": "yearly"}
+      ]
+    },
+    "riize_eunseok": {
+      "events": [
+        {"id": "riize_eunseok_birthday", "title": {"ko": "은석 생일", "en": "Eunseok's Birthday"}, "y": 2001, "m": 3, "d": 19, "repeat": "yearly"}
+      ]
+    },
+    "riize_sungchan": {
+      "events": [
+        {"id": "riize_sungchan_birthday", "title": {"ko": "성찬 생일", "en": "Sungchan's Birthday"}, "y": 2001, "m": 9, "d": 13, "repeat": "yearly"}
+      ]
+    },
+    "riize_wonbin": {
+      "events": [
+        {"id": "riize_wonbin_birthday", "title": {"ko": "원빈 생일", "en": "Wonbin's Birthday"}, "y": 2002, "m": 3, "d": 2, "repeat": "yearly"}
+      ]
+    },
+    "riize_sohee": {
+      "events": [
+        {"id": "riize_sohee_birthday", "title": {"ko": "소희 생일", "en": "Sohee's Birthday"}, "y": 2003, "m": 11, "d": 21, "repeat": "yearly"}
+      ]
+    },
+    "riize_anton": {
+      "events": [
+        {"id": "riize_anton_birthday", "title": {"ko": "앤톤 생일", "en": "Anton's Birthday"}, "y": 2004, "m": 3, "d": 21, "repeat": "yearly"}
+      ]
+    },
+    "treasure": {
+      "events": [
+        {"id": "treasure_debut", "title": {"ko": "트레저 데뷔", "en": "TREASURE Debut"}, "y": 2020, "m": 8, "d": 7, "repeat": "yearly"}
+      ]
+    },
+    "treasure_hyunsuk": {
+      "events": [
+        {"id": "treasure_hyunsuk_birthday", "title": {"ko": "최현석 생일", "en": "Hyunsuk's Birthday"}, "y": 1999, "m": 4, "d": 21, "repeat": "yearly"}
+      ]
+    },
+    "treasure_jihoon": {
+      "events": [
+        {"id": "treasure_jihoon_birthday", "title": {"ko": "지훈 생일", "en": "Jihoon's Birthday"}, "y": 2000, "m": 3, "d": 14, "repeat": "yearly"}
+      ]
+    },
+    "treasure_yoshi": {
+      "events": [
+        {"id": "treasure_yoshi_birthday", "title": {"ko": "요시 생일", "en": "Yoshi's Birthday"}, "y": 2000, "m": 5, "d": 15, "repeat": "yearly"}
+      ]
+    },
+    "treasure_junkyu": {
+      "events": [
+        {"id": "treasure_junkyu_birthday", "title": {"ko": "준규 생일", "en": "Junkyu's Birthday"}, "y": 2000, "m": 9, "d": 9, "repeat": "yearly"}
+      ]
+    },
+    "treasure_jaehyuk": {
+      "events": [
+        {"id": "treasure_jaehyuk_birthday", "title": {"ko": "윤재혁 생일", "en": "Jaehyuk's Birthday"}, "y": 2001, "m": 7, "d": 23, "repeat": "yearly"}
+      ]
+    },
+    "treasure_asahi": {
+      "events": [
+        {"id": "treasure_asahi_birthday", "title": {"ko": "아사히 생일", "en": "Asahi's Birthday"}, "y": 2001, "m": 8, "d": 20, "repeat": "yearly"}
+      ]
+    },
+    "treasure_doyoung": {
+      "events": [
+        {"id": "treasure_doyoung_birthday", "title": {"ko": "도영 생일", "en": "Doyoung's Birthday"}, "y": 2003, "m": 12, "d": 4, "repeat": "yearly"}
+      ]
+    },
+    "treasure_haruto": {
+      "events": [
+        {"id": "treasure_haruto_birthday", "title": {"ko": "하루토 생일", "en": "Haruto's Birthday"}, "y": 2004, "m": 4, "d": 5, "repeat": "yearly"}
+      ]
+    },
+    "treasure_jeongwoo": {
+      "events": [
+        {"id": "treasure_jeongwoo_birthday", "title": {"ko": "박정우 생일", "en": "Jeongwoo's Birthday"}, "y": 2004, "m": 9, "d": 28, "repeat": "yearly"}
+      ]
+    },
+    "treasure_junghwan": {
+      "events": [
+        {"id": "treasure_junghwan_birthday", "title": {"ko": "소정환 생일", "en": "Junghwan's Birthday"}, "y": 2005, "m": 2, "d": 18, "repeat": "yearly"}
+      ]
+    },
+    "rv": {
+      "events": [
+        {"id": "rv_debut", "title": {"ko": "레드벨벳 데뷔", "en": "Red Velvet Debut"}, "y": 2014, "m": 8, "d": 1, "repeat": "yearly"}
+      ]
+    },
+    "rv_irene": {
+      "events": [
+        {"id": "rv_irene_birthday", "title": {"ko": "아이린 생일", "en": "Irene's Birthday"}, "y": 1991, "m": 3, "d": 29, "repeat": "yearly"}
+      ]
+    },
+    "rv_seulgi": {
+      "events": [
+        {"id": "rv_seulgi_birthday", "title": {"ko": "슬기 생일", "en": "Seulgi's Birthday"}, "y": 1994, "m": 2, "d": 10, "repeat": "yearly"}
+      ]
+    },
+    "rv_wendy": {
+      "events": [
+        {"id": "rv_wendy_birthday", "title": {"ko": "웬디 생일", "en": "Wendy's Birthday"}, "y": 1994, "m": 2, "d": 21, "repeat": "yearly"}
+      ]
+    },
+    "rv_joy": {
+      "events": [
+        {"id": "rv_joy_birthday", "title": {"ko": "조이 생일", "en": "Joy's Birthday"}, "y": 1996, "m": 9, "d": 3, "repeat": "yearly"}
+      ]
+    },
+    "rv_yeri": {
+      "events": [
+        {"id": "rv_yeri_birthday", "title": {"ko": "예리 생일", "en": "Yeri's Birthday"}, "y": 1999, "m": 3, "d": 5, "repeat": "yearly"}
+      ]
+    },
+    "ald1": {
+      "events": [
+        {"id": "ald1_debut", "title": {"ko": "알파드라이브원 데뷔", "en": "ALPHA DRIVE ONE Debut"}, "y": 2026, "m": 1, "d": 12, "repeat": "yearly"}
+      ]
+    },
+    "ald1_junseo": {
+      "events": [
+        {"id": "ald1_junseo_birthday", "title": {"ko": "준서 생일", "en": "Junseo's Birthday"}, "y": 2001, "m": 11, "d": 20, "repeat": "yearly"}
+      ]
+    },
+    "ald1_arno": {
+      "events": [
+        {"id": "ald1_arno_birthday", "title": {"ko": "아르노 생일", "en": "Arno's Birthday"}, "y": 2002, "m": 7, "d": 7, "repeat": "yearly"}
+      ]
+    },
+    "ald1_leo": {
+      "events": [
+        {"id": "ald1_leo_birthday", "title": {"ko": "리오 생일", "en": "Leo's Birthday"}, "y": 2002, "m": 8, "d": 22, "repeat": "yearly"}
+      ]
+    },
+    "ald1_geonwoo": {
+      "events": [
+        {"id": "ald1_geonwoo_birthday", "title": {"ko": "건우 생일", "en": "Geonwoo's Birthday"}, "y": 2003, "m": 4, "d": 11, "repeat": "yearly"}
+      ]
+    },
+    "ald1_sangwon": {
+      "events": [
+        {"id": "ald1_sangwon_birthday", "title": {"ko": "상원 생일", "en": "Sangwon's Birthday"}, "y": 2003, "m": 5, "d": 8, "repeat": "yearly"}
+      ]
+    },
+    "ald1_xinlong": {
+      "events": [
+        {"id": "ald1_xinlong_birthday", "title": {"ko": "씬롱 생일", "en": "Xinlong's Birthday"}, "y": 2005, "m": 3, "d": 11, "repeat": "yearly"}
+      ]
+    },
+    "ald1_anxin": {
+      "events": [
+        {"id": "ald1_anxin_birthday", "title": {"ko": "안신 생일", "en": "Anxin's Birthday"}, "y": 2006, "m": 12, "d": 25, "repeat": "yearly"}
+      ]
+    },
+    "ald1_sanghyeon": {
+      "events": [
+        {"id": "ald1_sanghyeon_birthday", "title": {"ko": "상현 생일", "en": "Sanghyeon's Birthday"}, "y": 2007, "m": 9, "d": 19, "repeat": "yearly"}
+      ]
+    },
+    "snsd_sunny": {
+      "events": [
+        {"id": "snsd_sunny_birthday", "title": {"ko": "써니 생일", "en": "Sunny's Birthday"}, "y": 1989, "m": 5, "d": 15, "repeat": "yearly"}
+      ]
+    },
+    "snsd_tiffany": {
+      "events": [
+        {"id": "snsd_tiffany_birthday", "title": {"ko": "티파니 생일", "en": "Tiffany's Birthday"}, "y": 1989, "m": 8, "d": 1, "repeat": "yearly"}
+      ]
+    },
+    "snsd_hyoyeon": {
+      "events": [
+        {"id": "snsd_hyoyeon_birthday", "title": {"ko": "효연 생일", "en": "Hyoyeon's Birthday"}, "y": 1989, "m": 9, "d": 22, "repeat": "yearly"}
+      ]
+    },
+    "snsd_yuri": {
+      "events": [
+        {"id": "snsd_yuri_birthday", "title": {"ko": "유리 생일", "en": "Yuri's Birthday"}, "y": 1989, "m": 12, "d": 5, "repeat": "yearly"}
+      ]
+    },
+    "snsd_sooyoung": {
+      "events": [
+        {"id": "snsd_sooyoung_birthday", "title": {"ko": "수영 생일", "en": "Sooyoung's Birthday"}, "y": 1990, "m": 2, "d": 10, "repeat": "yearly"}
+      ]
+    },
+    "snsd_yoona": {
+      "events": [
+        {"id": "snsd_yoona_birthday", "title": {"ko": "윤아 생일", "en": "Yoona's Birthday"}, "y": 1990, "m": 5, "d": 30, "repeat": "yearly"}
+      ]
+    },
+    "snsd_seohyun": {
+      "events": [
+        {"id": "snsd_seohyun_birthday", "title": {"ko": "서현 생일", "en": "Seohyun's Birthday"}, "y": 1991, "m": 6, "d": 28, "repeat": "yearly"}
+      ]
+    },
+    "kim_jiwon": {
+      "events": [
+        {"id": "kim_jiwon_birthday", "title": {"ko": "김지원 생일", "en": "Kim Ji-won's Birthday"}, "y": 1992, "m": 10, "d": 19, "repeat": "yearly"}
+      ]
+    },
     "ive_wonyoung": {
       "events": [
         { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
@@ -1005,6 +1300,21 @@
     "com.offsong.monsta_wallpaper": ["illit_wonhee", "illit"],
     "com.offsong.ateez_wallpaper": ["ateez*"],
     "com.offsong.aespa": ["aespa*"],
+    "com.offsong.RMQUOTE": ["idle*"],
+    "com.offsong.aesthetic_quote": ["kiof*"],
+    "com.offsong.luvcon": ["izna*"],
+    "com.offsong.shinee_wallpaper": ["kim_jiwon"],
+    "com.offsong.Eunoia_wisdom": ["riize*"],
+    "com.offsong.treasure_wallpaper": ["treasure*"],
+    "com.offsong.snsd_wallpaper": ["snsd*", "taeyeon"],
+    "com.offsong.redvelvet": ["rv*"],
+    "com.offsong.jeonsomi_wallpaper": ["ald1*"],
+    "com.offsong.Pantone_art": ["skz_felix", "skz"],
+    "com.offsong.seonho_wallpaper": ["fromis9_chaeyoung", "fromis9"],
+    "com.offsong.JINQUOTE": ["blackpink_jennie", "blackpink"],
+    "com.offsong.randombooks": ["ive_yujin", "ive"],
+    "com.offsong.Eunoia_religion": ["nmixx_haewon", "nmixx"],
+    "com.offsong.sserafim_wallpaper": ["lsf*"],
     "com.offsong.song_wallpaper": ["sgi"],
     "com.offsong.stayc_wallpaper": ["stayc*"],
     "com.offsong.mind_test": ["meovv*"],
