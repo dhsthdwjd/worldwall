@@ -12,5 +12,41 @@
 	    "preview1": "https://i.pinimg.com/474x/db/b9/fc/dbb9fcc132652fd1d14a095e1607efa9.jpg",
 	    "preview2": "https://i.pinimg.com/474x/69/09/70/6909706c34530bd1a76056182e51ecd7.jpg",
 	    "preview3": "https://i.pinimg.com/474x/7b/72/6d/7b726dfec8c330dbf65da3efac4040b5.jpg"
-  	  }
+  	  },
+  	{
+  	    "name": "LIV",
+  	    "name_kor": "리브",
+  	    "preview1": "https://i.pinimg.com/474x/40/e7/f5/40e7f597100afdeab8e263c0881b16e6.jpg",
+  	    "preview2": "https://i.pinimg.com/474x/68/1c/00/681c004d3f3c7e5fd1be0c76ca96dee9.jpg",
+  	    "preview3": "https://i.pinimg.com/474x/d4/f6/9f/d4f69fb314ebcb8880951715d243696d.jpg"
+  	  },
+    	{
+    	    "name": "MAY",
+    	    "name_kor": "메이",
+    	    "preview1": "https://i.pinimg.com/474x/0d/cf/30/0dcf306a6ae1c9dbfb858473e66202b4.jpg",
+    	    "preview2": "https://i.pinimg.com/474x/e2/8f/09/e28f0985b177f97fdaeeeb23696b0d68.jpg",
+    	    "preview3": "https://i.pinimg.com/474x/62/30/ac/6230ac322a8107f40e103b1de3ea046d.jpg"
+    	  },
+	    	{
+	    	    "name": "MINAMI",
+	    	    "name_kor": "미나미",
+	    	    "preview1": "https://i.pinimg.com/474x/ea/76/df/ea76dfcd063dd23077fad5525b2cf0c8.jpg",
+	    	    "preview2": "https://i.pinimg.com/474x/86/44/16/864416c9c701aa718382aba8b9db8ae8.jpg",
+	    	    "preview3": "https://i.pinimg.com/474x/ee/00/a1/ee00a1d6a3564bc98bc40c357229ab8b.jpg"
+	    	  },
+		    	{
+		    	    "name": "WONI",
+		    	    "name_kor": "원이",
+		    	    "preview1": "https://i.pinimg.com/474x/0c/d9/52/0cd952aeb0194357241da660ae164f22.jpg",
+		    	    "preview2": "https://i.pinimg.com/474x/a4/20/f6/a420f60d23d32ef6ec97f263c9f7f693.jpg",
+		    	    "preview3": "https://i.pinimg.com/474x/fb/d7/75/fbd7759b432fc8c2a444f05e8c6231ff.jpg"
+		    	  },
+			    	{
+			    	    "name": "ZENA",
+			    	    "name_kor": "제나",
+			    	    "preview1": "https://i.pinimg.com/474x/b1/4f/4f/b14f4f6f7a68654d417b906f8613eada.jpg",
+			    	    "preview2": "https://i.pinimg.com/474x/04/3f/0b/043f0b32dd227bec55144221b9704210.jpg",
+			    	    "preview3": "https://i.pinimg.com/474x/b8/3b/99/b83b994365af32c3158a16cfca55f241.jpg"
+			    	  }
+	  
 ]
