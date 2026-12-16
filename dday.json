@@ -1278,6 +1278,156 @@
       "events": [
         { "id": "anime", "title": { "ko": "에반게리온 첫 방송", "en": "Evangelion premiere" }, "y": 1995, "m": 10, "d": 4 }
       ]
+    },
+    "newjeans_hanni": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "하니 생일", "en": "Hanni's birthday" }, "y": 2004, "m": 10, "d": 6, "repeat": "yearly" }
+      ]
+    },
+    "newjeans_haerin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "해린 생일", "en": "Haerin's birthday" }, "y": 2006, "m": 5, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "newjeans_hyein": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "혜인 생일", "en": "Hyein's birthday" }, "y": 2008, "m": 4, "d": 21, "repeat": "yearly" }
+      ]
+    },
+    "seolhyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "설현 생일", "en": "Seolhyun's birthday" }, "y": 1995, "m": 1, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "kim_yoojung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김유정 생일", "en": "Kim You-jung's birthday" }, "y": 1999, "m": 9, "d": 22, "repeat": "yearly" }
+      ]
+    },
+    "triples": {
+      "events": [
+        { "id": "debut", "title": { "ko": "트리플에스 데뷔", "en": "tripleS debut" }, "y": 2023, "m": 2, "d": 13 }
+      ]
+    },
+    "triples_seoyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "윤서연 생일", "en": "Yoon SeoYeon's birthday" }, "y": 2003, "m": 8, "d": 6, "repeat": "yearly" }
+      ]
+    },
+    "triples_hyerin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "정혜린 생일", "en": "Jeong HyeRin's birthday" }, "y": 2007, "m": 4, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "triples_jiwoo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이지우 생일", "en": "Lee JiWoo's birthday" }, "y": 2005, "m": 10, "d": 24, "repeat": "yearly" }
+      ]
+    },
+    "triples_chaeyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김채연 생일", "en": "Kim ChaeYeon's birthday" }, "y": 2004, "m": 12, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "triples_yooyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김유연 생일", "en": "Kim YooYeon's birthday" }, "y": 2001, "m": 2, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "triples_soomin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김수민 생일", "en": "Kim SooMin's birthday" }, "y": 2007, "m": 10, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "triples_nakyoung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김나경 생일", "en": "Kim NaKyoung's birthday" }, "y": 2002, "m": 10, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "triples_yubin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "공유빈 생일", "en": "Gong YuBin's birthday" }, "y": 2005, "m": 2, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "triples_kaede": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "카에데 생일", "en": "Kaede's birthday" }, "y": 2005, "m": 12, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "triples_dahyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "서다현 생일", "en": "Seo DaHyun's birthday" }, "y": 2003, "m": 1, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "triples_kotone": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "코토네 생일", "en": "Kotone's birthday" }, "y": 2004, "m": 3, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "triples_yeonji": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "곽연지 생일", "en": "Kwak YeonJi's birthday" }, "y": 2008, "m": 1, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "triples_nien": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "니엔 생일", "en": "Nien's birthday" }, "y": 2003, "m": 6, "d": 2, "repeat": "yearly" }
+      ]
+    },
+    "triples_sohyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "박소현 생일", "en": "Park SoHyun's birthday" }, "y": 2002, "m": 10, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "triples_xinyu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "신위 생일", "en": "Xinyu's birthday" }, "y": 2002, "m": 5, "d": 25, "repeat": "yearly" }
+      ]
+    },
+    "triples_mayu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "마유 생일", "en": "Mayu's birthday" }, "y": 2002, "m": 5, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "triples_lynn": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "린 생일", "en": "Lynn's birthday" }, "y": 2006, "m": 4, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "triples_joobin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "주빈 생일", "en": "JooBin's birthday" }, "y": 2009, "m": 1, "d": 16, "repeat": "yearly" }
+      ]
+    },
+    "triples_hayeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "정하연 생일", "en": "Jeong HaYeon's birthday" }, "y": 2007, "m": 8, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "triples_shion": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "박시온 생일", "en": "Park ShiOn's birthday" }, "y": 2006, "m": 4, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "triples_chaewon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김채원 생일", "en": "Kim ChaeWon's birthday" }, "y": 2007, "m": 5, "d": 2, "repeat": "yearly" }
+      ]
+    },
+    "triples_sullin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "설린 생일", "en": "Sullin's birthday" }, "y": 2006, "m": 11, "d": 30, "repeat": "yearly" }
+      ]
+    },
+    "triples_seoah": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "서아 생일", "en": "SeoAh's birthday" }, "y": 2010, "m": 6, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "triples_jiyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지연 생일", "en": "JiYeon's birthday" }, "y": 2004, "m": 2, "d": 13, "repeat": "yearly" }
+      ]
     }
   },
   "apps": {
@@ -1354,6 +1504,12 @@
     "com.offsong.txtpaper": ["txt*"],
     "com.offsong.randomlovebooks": ["taylor"],
     "com.offsong.sleep_sound": ["tws*"],
-    "com.offsong.seventeen_wallpaper": ["svt*"]
+    "com.offsong.seventeen_wallpaper": ["svt*"],
+    "com.offsong.seolhyun_wallpaper": ["seolhyun"],
+    "com.offsong.boyz_wallpaper": ["kim_yoojung"],
+    "com.offsong.blinkquote": ["newjeans*"],
+    "com.offsong.enhypen_jungwon": ["enhypen_jungwon", "enhypen"],
+    "com.offsong.tzuyu_wallpaper": ["twice_tzuyu", "twice"],
+    "com.offsong.ash_wallpaper": ["triples*"]
   }
 }
