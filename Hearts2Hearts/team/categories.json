@@ -12,5 +12,62 @@
 	    "preview1": "https://i.pinimg.com/474x/b7/14/c1/b714c1365f7b6e9333d24879b34d3dc1.jpg",
 	    "preview2": "https://i.pinimg.com/474x/a7/82/8d/a7828dc95f340f297beead9744cbe491.jpg",
 	    "preview3": "https://i.pinimg.com/474x/30/a1/83/30a18310a602b08fe6afb480cf4fae08.jpg"
+  	  },
+  	{
+  	    "name": "JIWOO",
+  	    "name_kor": "지우",
+  	    "preview1": "https://i.pinimg.com/474x/20/ce/57/20ce574866737a9bc6c3807ce96dc2be.jpg",
+  	    "preview2": "https://i.pinimg.com/474x/aa/43/dc/aa43dc165f9f2497b99a8bf84d7dcc65.jpg",
+  	    "preview3": "https://i.pinimg.com/474x/94/ec/09/94ec09175a1ea52e41c5be8c168eacf0.jpg"
+  	  },
+    	{
+    	    "name": "CARMEN",
+    	    "name_kor": "카르멘",
+    	    "preview1": "https://i.pinimg.com/474x/9f/f2/68/9ff2686227caac6635b634792bf511dd.jpg",
+    	    "preview2": "https://i.pinimg.com/474x/03/a7/62/03a762bbac3e4c6bd06b00805bf54cd0.jpg",
+    	    "preview3": "https://i.pinimg.com/474x/c4/c6/46/c4c646e4c6b1a4304384afa38cdfeeb4.jpg"
+    	  },
+    	{
+    	    "name": "YUHA",
+    	    "name_kor": "유하",
+    	    "preview1": "https://i.pinimg.com/474x/6f/7a/84/6f7a84230ebf8ee674aecaf0b7b51693.jpg",
+    	    "preview2": "https://i.pinimg.com/474x/15/1a/d1/151ad1cf7609864f52c3156b8e97d752.jpg",
+    	    "preview3": "https://i.pinimg.com/474x/5c/22/6c/5c226cb2b5d7816f770d2565294c5145.jpg"
+    	  },
+	    	{
+	    	    "name": "STELLA",
+	    	    "name_kor": "스텔라",
+	    	    "preview1": "https://i.pinimg.com/474x/80/cc/73/80cc73f93cb81ac111803bb71a351dde.jpg",
+	    	    "preview2": "https://i.pinimg.com/474x/df/e6/ac/dfe6ac260607ae8dd1560ed1e6aa5f82.jpg",
+	    	    "preview3": "https://i.pinimg.com/474x/71/ed/d5/71edd5405c2a7001fad070d98cac365a.jpg"
+	    	  },
+      	{
+      	    "name": "JUUN",
+      	    "name_kor": "주은",
+      	    "preview1": "https://i.pinimg.com/474x/61/68/95/6168950fe73828dd232dd3db586971f0.jpg",
+      	    "preview2": "https://i.pinimg.com/474x/ed/41/4c/ed414c5a7626def27095d1b14e94567f.jpg",
+      	    "preview3": "https://i.pinimg.com/474x/5b/e1/48/5be148244e5d384b4817da68bc22e8e3.jpg"
+      	  },
+        	{
+        	    "name": "A-NA",
+        	    "name_kor": "에이나",
+        	    "preview1": "https://i.pinimg.com/474x/b3/b5/d9/b3b5d9b1c73dc107ee6bf5664d5caf52.jpg",
+        	    "preview2": "https://i.pinimg.com/474x/15/2d/46/152d460da763b70e8f8a2f6477026f13.jpg",
+        	    "preview3": "https://i.pinimg.com/474x/20/62/9c/20629c353ab1b3c12bb0a033e46d649b.jpg"
+        	  },
+
+  	{
+  	    "name": "IAN",
+  	    "name_kor": "이안",
+  	    "preview1": "https://i.pinimg.com/474x/bc/f8/0a/bcf80a96cfffd768055f7102d77f10ef.jpg",
+  	    "preview2": "https://i.pinimg.com/474x/a0/d9/99/a0d9992ab548d731b35ac0a20c21a6d6.jpg",
+  	    "preview3": "https://i.pinimg.com/474x/ed/1c/5b/ed1c5bd30d4ccc6292a5b36f7e7893d1.jpg"
+  	  },
+  	{
+  	    "name": "YE-ON",
+  	    "name_kor": "예온",
+  	    "preview1": "https://i.pinimg.com/474x/55/47/25/5547259fcf4956c602830410f8db88c7.jpg",
+  	    "preview2": "https://i.pinimg.com/474x/1c/72/06/1c720628b6b7a13f4412923821e71259.jpg",
+  	    "preview3": "https://i.pinimg.com/474x/23/ea/ab/23eaabe7a14b19b26ac39931dbe5a951.jpg"
   	  }
 ]
