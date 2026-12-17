@@ -1722,6 +1722,143 @@
       "events": [
         { "id": "birthday", "title": { "ko": "마키 생일", "en": "Maki's birthday" }, "y": 2006, "m": 2, "d": 17, "repeat": "yearly" }
       ]
+    },
+    "curry": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "스테판 커리 생일", "en": "Stephen Curry's birthday" }, "y": 1988, "m": 3, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "fireforce": {
+      "events": [
+        { "id": "manga", "title": { "ko": "불꽃 소방대 연재 시작", "en": "Fire Force manga debut" }, "y": 2015, "m": 9, "d": 23 },
+        { "id": "anime", "title": { "ko": "불꽃 소방대 애니 첫 방송", "en": "Fire Force anime premiere" }, "y": 2019, "m": 7, "d": 6 }
+      ]
+    },
+    "chuu": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "츄 생일", "en": "Chuu's birthday" }, "y": 1999, "m": 10, "d": 20, "repeat": "yearly" },
+        { "id": "solo", "title": { "ko": "츄 솔로 데뷔", "en": "Chuu solo debut" }, "y": 2023, "m": 10, "d": 18 }
+      ]
+    },
+    "adp": {
+      "events": [
+        { "id": "debut", "title": { "ko": "올데이 프로젝트 데뷔", "en": "ALLDAY PROJECT debut" }, "y": 2025, "m": 6, "d": 23 }
+      ]
+    },
+    "adp_annie": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "애니 생일", "en": "Annie's birthday" }, "y": 2002, "m": 1, "d": 23, "repeat": "yearly" }
+      ]
+    },
+    "adp_tarzzan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "타잔 생일", "en": "Tarzzan's birthday" }, "y": 2002, "m": 9, "d": 27, "repeat": "yearly" }
+      ]
+    },
+    "adp_bailey": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "베일리 생일", "en": "Bailey's birthday" }, "y": 2004, "m": 2, "d": 24, "repeat": "yearly" }
+      ]
+    },
+    "adp_woochan": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "우찬 생일", "en": "Woochan's birthday" }, "y": 2005, "m": 1, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "adp_youngseo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "영서 생일", "en": "Youngseo's birthday" }, "y": 2005, "m": 11, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "day6": {
+      "events": [
+        { "id": "debut", "title": { "ko": "데이식스 데뷔", "en": "DAY6 debut" }, "y": 2015, "m": 9, "d": 7 }
+      ]
+    },
+    "day6_sungjin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "성진 생일", "en": "Sungjin's birthday" }, "y": 1993, "m": 1, "d": 16, "repeat": "yearly" }
+      ]
+    },
+    "day6_youngk": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "영케이 생일", "en": "Young K's birthday" }, "y": 1993, "m": 12, "d": 19, "repeat": "yearly" }
+      ]
+    },
+    "day6_wonpil": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "원필 생일", "en": "Wonpil's birthday" }, "y": 1994, "m": 4, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "day6_dowoon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "도운 생일", "en": "Dowoon's birthday" }, "y": 1995, "m": 8, "d": 25, "repeat": "yearly" }
+      ]
+    },
+    "izone": {
+      "events": [
+        { "id": "debut", "title": { "ko": "아이즈원 데뷔", "en": "IZ*ONE debut" }, "y": 2018, "m": 10, "d": 29 }
+      ]
+    },
+    "izone_eunbi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "권은비 생일", "en": "Kwon Eunbi's birthday" }, "y": 1995, "m": 9, "d": 27, "repeat": "yearly" }
+      ]
+    },
+    "izone_sakura": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "미야와키 사쿠라 생일", "en": "Miyawaki Sakura's birthday" }, "y": 1998, "m": 3, "d": 19, "repeat": "yearly" }
+      ]
+    },
+    "izone_hyewon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "강혜원 생일", "en": "Kang Hyewon's birthday" }, "y": 1999, "m": 7, "d": 5, "repeat": "yearly" }
+      ]
+    },
+    "izone_yena": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "최예나 생일", "en": "Choi Yena's birthday" }, "y": 1999, "m": 9, "d": 29, "repeat": "yearly" }
+      ]
+    },
+    "izone_chaeyeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이채연 생일", "en": "Lee Chaeyeon's birthday" }, "y": 2000, "m": 1, "d": 11, "repeat": "yearly" }
+      ]
+    },
+    "izone_chaewon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김채원 생일", "en": "Kim Chaewon's birthday" }, "y": 2000, "m": 8, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "izone_minju": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김민주 생일", "en": "Kim Minju's birthday" }, "y": 2001, "m": 2, "d": 5, "repeat": "yearly" }
+      ]
+    },
+    "izone_nako": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "야부키 나코 생일", "en": "Yabuki Nako's birthday" }, "y": 2001, "m": 6, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "izone_hitomi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "혼다 히토미 생일", "en": "Honda Hitomi's birthday" }, "y": 2001, "m": 10, "d": 6, "repeat": "yearly" }
+      ]
+    },
+    "izone_yuri": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "조유리 생일", "en": "Jo Yuri's birthday" }, "y": 2001, "m": 10, "d": 22, "repeat": "yearly" }
+      ]
+    },
+    "izone_yujin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "안유진 생일", "en": "An Yujin's birthday" }, "y": 2003, "m": 9, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "izone_wonyoung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Jang Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
+      ]
     }
   },
   "apps": {
@@ -1832,6 +1969,20 @@
     "com.offsong.themetodo3": ["itzy_yeji", "itzy"],
     "com.offsong.enhypen_sunoo": ["enhypen_sunoo", "enhypen"],
     "com.offsong.sonnaeun_wallpaper": ["son_naeun"],
-    "com.offsong.sejeong_wallpaper": ["kim_sejeong"]
+    "com.offsong.sejeong_wallpaper": ["kim_sejeong"],
+    "com.offsong.junho_wallpaper": ["fromis9_jiwon", "fromis9"],
+    "com.offsong.hanni_wallpaper": ["newjeans_hanni", "newjeans"],
+    "com.offsong.themetodo4": ["itzy_ryujin", "itzy"],
+    "com.offsong.shownu_wallpaper": ["twice_mina", "twice"],
+    "com.offsong.enhypen_niki": ["enhypen_niki", "enhypen"],
+    "com.offsong.Eunoia_experience": ["nmixx_jiwoo", "nmixx"],
+    "com.offsong.todo": ["rescene_minami", "rescene"],
+    "com.offsong.buddhismquotes": ["rescene_may", "rescene"],
+    "com.offsong.allcat_wallpaper": ["curry"],
+    "com.offsong.ab6ix_wallpaper": ["fireforce"],
+    "com.offsong.videogame_wallpaper": ["adp*"],
+    "com.offsong.spin_wheel": ["izone*"],
+    "com.offsong.chuu_wallpaper": ["chuu"],
+    "com.offsong.newquiz": ["day6*"]
   }
 }
