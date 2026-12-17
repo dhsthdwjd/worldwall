@@ -1859,7 +1859,31 @@
       "events": [
         { "id": "birthday", "title": { "ko": "장원영 생일", "en": "Jang Wonyoung's birthday" }, "y": 2004, "m": 8, "d": 31, "repeat": "yearly" }
       ]
-    }
+    },
+    "danielle": { "events": [{"id": "birthday", "title": {"ko": "다니엘 생일", "en": "Danielle's birthday"}, "y": 2005, "m": 4, "d": 11, "repeat": "yearly"}] },
+    "viviz": { "events": [{"id": "debut", "title": {"ko": "비비지 데뷔", "en": "VIVIZ debut"}, "y": 2022, "m": 2, "d": 9}] },
+    "viviz_eunha": { "events": [{"id": "birthday", "title": {"ko": "은하 생일", "en": "Eunha's birthday"}, "y": 1997, "m": 5, "d": 30, "repeat": "yearly"}] },
+    "viviz_sinb": { "events": [{"id": "birthday", "title": {"ko": "신비 생일", "en": "SinB's birthday"}, "y": 1998, "m": 6, "d": 3, "repeat": "yearly"}] },
+    "viviz_umji": { "events": [{"id": "birthday", "title": {"ko": "엄지 생일", "en": "Umji's birthday"}, "y": 1998, "m": 8, "d": 19, "repeat": "yearly"}] },
+    "ahof": { "events": [{"id": "debut", "title": {"ko": "아홉 데뷔", "en": "AHOF debut"}, "y": 2025, "m": 7, "d": 1}] },
+    "ahof_steven": { "events": [{"id": "birthday", "title": {"ko": "스티븐 생일", "en": "Steven's birthday"}, "y": 2000, "m": 1, "d": 17, "repeat": "yearly"}] },
+    "ahof_jeongwoo": { "events": [{"id": "birthday", "title": {"ko": "서정우 생일", "en": "Jeongwoo's birthday"}, "y": 2001, "m": 9, "d": 6, "repeat": "yearly"}] },
+    "ahof_woongki": { "events": [{"id": "birthday", "title": {"ko": "차웅기 생일", "en": "Woongki's birthday"}, "y": 2002, "m": 4, "d": 23, "repeat": "yearly"}] },
+    "ahof_shuaibo": { "events": [{"id": "birthday", "title": {"ko": "장슈아이보 생일", "en": "Shuaibo's birthday"}, "y": 2002, "m": 7, "d": 2, "repeat": "yearly"}] },
+    "ahof_han": { "events": [{"id": "birthday", "title": {"ko": "박한 생일", "en": "Han's birthday"}, "y": 2003, "m": 9, "d": 25, "repeat": "yearly"}] },
+    "ahof_jl": { "events": [{"id": "birthday", "title": {"ko": "제이엘 생일", "en": "JL's birthday"}, "y": 2004, "m": 4, "d": 21, "repeat": "yearly"}] },
+    "ahof_juwon": { "events": [{"id": "birthday", "title": {"ko": "박주원 생일", "en": "Juwon's birthday"}, "y": 2006, "m": 7, "d": 24, "repeat": "yearly"}] },
+    "ahof_chihen": { "events": [{"id": "birthday", "title": {"ko": "즈언 생일", "en": "Chih En's birthday"}, "y": 2006, "m": 10, "d": 28, "repeat": "yearly"}] },
+    "ahof_daisuke": { "events": [{"id": "birthday", "title": {"ko": "다이스케 생일", "en": "Daisuke's birthday"}, "y": 2009, "m": 12, "d": 25, "repeat": "yearly"}] },
+    "p1h": { "events": [{"id": "debut", "title": {"ko": "피원하모니 데뷔", "en": "P1Harmony debut"}, "y": 2020, "m": 10, "d": 28}] },
+    "p1h_keeho": { "events": [{"id": "birthday", "title": {"ko": "기호 생일", "en": "Keeho's birthday"}, "y": 2001, "m": 9, "d": 27, "repeat": "yearly"}] },
+    "p1h_theo": { "events": [{"id": "birthday", "title": {"ko": "테오 생일", "en": "Theo's birthday"}, "y": 2001, "m": 7, "d": 1, "repeat": "yearly"}] },
+    "p1h_jiung": { "events": [{"id": "birthday", "title": {"ko": "지웅 생일", "en": "Jiung's birthday"}, "y": 2001, "m": 10, "d": 7, "repeat": "yearly"}] },
+    "p1h_intak": { "events": [{"id": "birthday", "title": {"ko": "인탁 생일", "en": "Intak's birthday"}, "y": 2003, "m": 8, "d": 31, "repeat": "yearly"}] },
+    "p1h_soul": { "events": [{"id": "birthday", "title": {"ko": "소울 생일", "en": "Soul's birthday"}, "y": 2005, "m": 2, "d": 1, "repeat": "yearly"}] },
+    "p1h_jongseob": { "events": [{"id": "birthday", "title": {"ko": "종섭 생일", "en": "Jongseob's birthday"}, "y": 2005, "m": 11, "d": 19, "repeat": "yearly"}] },
+    "cho_yihyun": { "events": [{"id": "birthday", "title": {"ko": "조이현 생일", "en": "Cho Yi-hyun's birthday"}, "y": 1999, "m": 12, "d": 8, "repeat": "yearly"}] },
+    "youngtak": { "events": [{"id": "birthday", "title": {"ko": "영탁 생일", "en": "Youngtak's birthday"}, "y": 1983, "m": 5, "d": 13, "repeat": "yearly"}] }
   },
   "apps": {
     "com.offsong.Eunoia_art": ["svt_joshua", "svt"],
@@ -1983,6 +2007,20 @@
     "com.offsong.videogame_wallpaper": ["adp*"],
     "com.offsong.spin_wheel": ["izone*"],
     "com.offsong.chuu_wallpaper": ["chuu"],
-    "com.offsong.newquiz": ["day6*"]
+    "com.offsong.newquiz": ["day6*"],
+    "com.offsong.danielle_wallpaper": ["danielle"],
+    "com.offsong.VQUOTE": ["lsf_kazuha", "lsf"],
+    "com.offsong.kiyong_wallpaper": ["blackpink_lisa", "blackpink"],
+    "com.offsong.dressup_wallpaper": ["ive_rei", "ive"],
+    "com.offsong.pattern_generator": ["aespa_giselle", "aespa"],
+    "com.offsong.momo_wallpaper": ["twice_momo", "twice"],
+    "com.offsong.themetodo5": ["svt_seungkwan", "svt"],
+    "com.offsong.irene_wallpaper": ["skz_leeknow", "skz"],
+    "com.offsong.enhypen_sunghoon": ["enhypen_sunghoon", "enhypen"],
+    "com.offsong.viviz_wallpaper": ["viviz*"],
+    "com.offsong.JIMINQUOTE": ["ahof*"],
+    "com.offsong.pm_wallpaper": ["p1h*"],
+    "com.offsong.yihyun_wallpaper": ["cho_yihyun"],
+    "com.offsong.youngtak_wallpaper": ["youngtak"]
   }
 }
