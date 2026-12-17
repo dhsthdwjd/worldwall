@@ -1428,6 +1428,167 @@
       "events": [
         { "id": "birthday", "title": { "ko": "지연 생일", "en": "JiYeon's birthday" }, "y": 2004, "m": 2, "d": 13, "repeat": "yearly" }
       ]
+    },
+    "kep1er": {
+      "events": [
+        { "id": "debut", "title": { "ko": "케플러 데뷔", "en": "Kep1er debut" }, "y": 2022, "m": 1, "d": 3 }
+      ]
+    },
+    "kep1er_yujin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "유진 생일", "en": "Yujin's birthday" }, "y": 1996, "m": 8, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "kep1er_xiaoting": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "샤오팅 생일", "en": "Xiaoting's birthday" }, "y": 1999, "m": 11, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "kep1er_chaehyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "채현 생일", "en": "Chaehyun's birthday" }, "y": 2002, "m": 4, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "kep1er_dayeon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "다연 생일", "en": "Dayeon's birthday" }, "y": 2003, "m": 3, "d": 2, "repeat": "yearly" }
+      ]
+    },
+    "kep1er_hikaru": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "히카루 생일", "en": "Hikaru's birthday" }, "y": 2004, "m": 3, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "kep1er_bahiyyih": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "휴닝바히에 생일", "en": "Huening Bahiyyih's birthday" }, "y": 2004, "m": 7, "d": 27, "repeat": "yearly" }
+      ]
+    },
+    "sj": {
+      "events": [
+        { "id": "debut", "title": { "ko": "슈퍼주니어 데뷔", "en": "SUPER JUNIOR debut" }, "y": 2005, "m": 11, "d": 6 }
+      ]
+    },
+    "sj_leeteuk": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이특 생일", "en": "Leeteuk's birthday" }, "y": 1983, "m": 7, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "sj_heechul": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "희철 생일", "en": "Heechul's birthday" }, "y": 1983, "m": 7, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "sj_yesung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "예성 생일", "en": "Yesung's birthday" }, "y": 1984, "m": 8, "d": 24, "repeat": "yearly" }
+      ]
+    },
+    "sj_shindong": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "신동 생일", "en": "Shindong's birthday" }, "y": 1985, "m": 9, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "sj_eunhyuk": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "은혁 생일", "en": "Eunhyuk's birthday" }, "y": 1986, "m": 4, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "sj_siwon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "시원 생일", "en": "Siwon's birthday" }, "y": 1986, "m": 4, "d": 7, "repeat": "yearly" }
+      ]
+    },
+    "sj_donghae": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "동해 생일", "en": "Donghae's birthday" }, "y": 1986, "m": 10, "d": 15, "repeat": "yearly" }
+      ]
+    },
+    "sj_ryeowook": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "려욱 생일", "en": "Ryeowook's birthday" }, "y": 1987, "m": 6, "d": 21, "repeat": "yearly" }
+      ]
+    },
+    "sj_kyuhyun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "규현 생일", "en": "Kyuhyun's birthday" }, "y": 1988, "m": 2, "d": 3, "repeat": "yearly" }
+      ]
+    },
+    "zb1": {
+      "events": [
+        { "id": "debut", "title": { "ko": "제로베이스원 데뷔", "en": "ZEROBASEONE debut" }, "y": 2023, "m": 7, "d": 10 }
+      ]
+    },
+    "zb1_jiwoong": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김지웅 생일", "en": "Kim Ji Woong's birthday" }, "y": 1998, "m": 12, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "zb1_hanbin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "성한빈 생일", "en": "Sung Han Bin's birthday" }, "y": 2001, "m": 6, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "zb1_matthew": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "석매튜 생일", "en": "Seok Matthew's birthday" }, "y": 2002, "m": 5, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "zb1_taerae": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김태래 생일", "en": "Kim Tae Rae's birthday" }, "y": 2002, "m": 7, "d": 14, "repeat": "yearly" }
+      ]
+    },
+    "zb1_gunwook": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "박건욱 생일", "en": "Park Gun Wook's birthday" }, "y": 2005, "m": 1, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "omg": {
+      "events": [
+        { "id": "debut", "title": { "ko": "오마이걸 데뷔", "en": "OH MY GIRL debut" }, "y": 2015, "m": 4, "d": 21 }
+      ]
+    },
+    "omg_hyojung": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "효정 생일", "en": "Hyojung's birthday" }, "y": 1994, "m": 7, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "omg_mimi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "미미 생일", "en": "Mimi's birthday" }, "y": 1995, "m": 5, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "omg_yooa": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "유아 생일", "en": "YooA's birthday" }, "y": 1995, "m": 9, "d": 17, "repeat": "yearly" }
+      ]
+    },
+    "omg_seunghee": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "승희 생일", "en": "Seunghee's birthday" }, "y": 1996, "m": 1, "d": 25, "repeat": "yearly" }
+      ]
+    },
+    "omg_yubin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "유빈 생일", "en": "Yubin's birthday" }, "y": 1997, "m": 9, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "omg_arin": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "아린 생일", "en": "Arin's birthday" }, "y": 1999, "m": 6, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "han_sohee": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "한소희 생일", "en": "Han So-hee's birthday" }, "y": 1993, "m": 11, "d": 18, "repeat": "yearly" }
+      ]
+    },
+    "jjk": {
+      "events": [
+        { "id": "manga", "title": { "ko": "주술회전 연재 시작", "en": "Jujutsu Kaisen manga debut" }, "y": 2018, "m": 3, "d": 5 },
+        { "id": "anime", "title": { "ko": "주술회전 애니 첫 방송", "en": "Jujutsu Kaisen anime premiere" }, "y": 2020, "m": 10, "d": 3 }
+      ]
     }
   },
   "apps": {
@@ -1510,6 +1671,21 @@
     "com.offsong.blinkquote": ["newjeans*"],
     "com.offsong.enhypen_jungwon": ["enhypen_jungwon", "enhypen"],
     "com.offsong.tzuyu_wallpaper": ["twice_tzuyu", "twice"],
-    "com.offsong.ash_wallpaper": ["triples*"]
+    "com.offsong.ash_wallpaper": ["triples*"],
+    "com.offsong.haerin_wallpaper": ["newjeans_haerin", "newjeans"],
+    "com.offsong.randomlunch": ["rescene_liv", "rescene"],
+    "com.offsong.memebird_wallpaper": ["ive_gaeul", "ive"],
+    "com.offsong.xdinary_wallpaper": ["blackpink_jisoo", "blackpink"],
+    "com.offsong.dohyun_wallpaper": ["twice_dahyun", "twice"],
+    "com.offsong.picturequotes": ["fromis9_nagyung", "fromis9"],
+    "com.offsong.gifs_enhypen": ["h2h_jiwoo", "h2h"],
+    "com.offsong.hero_trot": ["itzy_chaeryeong", "itzy"],
+    "com.offsong.enhypen_heeseung": ["enhypen_heeseung"],
+    "com.offsong.girls999_wallpaper": ["kep1er*"],
+    "com.offsong.plusminus": ["sj*"],
+    "com.offsong.exoquote": ["jjk"],
+    "com.offsong.jungseok_wallpaper": ["zb1*"],
+    "com.offsong.sohee_wallpaper": ["han_sohee"],
+    "com.offsong.omg_wallpaper": ["omg*"]
   }
 }
