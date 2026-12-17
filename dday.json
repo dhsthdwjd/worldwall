@@ -1589,6 +1589,139 @@
         { "id": "manga", "title": { "ko": "주술회전 연재 시작", "en": "Jujutsu Kaisen manga debut" }, "y": 2018, "m": 3, "d": 5 },
         { "id": "anime", "title": { "ko": "주술회전 애니 첫 방송", "en": "Jujutsu Kaisen anime premiere" }, "y": 2020, "m": 10, "d": 3 }
       ]
+    },
+    "scarlett": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "스칼렛 요한슨 생일", "en": "Scarlett Johansson's birthday" }, "y": 1984, "m": 11, "d": 22, "repeat": "yearly" }
+      ]
+    },
+    "lcw": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "이찬원 생일", "en": "Lee Chan-won's birthday" }, "y": 1996, "m": 11, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "gdragon": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "지드래곤 생일", "en": "G-DRAGON's birthday" }, "y": 1988, "m": 8, "d": 18, "repeat": "yearly" },
+        { "id": "debut", "title": { "ko": "빅뱅 데뷔", "en": "BIGBANG debut" }, "y": 2006, "m": 8, "d": 19 },
+        { "id": "solo", "title": { "ko": "지드래곤 솔로 데뷔", "en": "G-DRAGON solo debut" }, "y": 2009, "m": 8, "d": 18 }
+      ]
+    },
+    "ccs": {
+      "events": [
+        { "id": "anime", "title": { "ko": "카드캡터 체리 첫 방송", "en": "Cardcaptor Sakura anime premiere" }, "y": 1998, "m": 4, "d": 7 }
+      ]
+    },
+    "son_naeun": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "손나은 생일", "en": "Son Na-eun's birthday" }, "y": 1994, "m": 2, "d": 10, "repeat": "yearly" }
+      ]
+    },
+    "kim_sejeong": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "김세정 생일", "en": "Kim Se-jeong's birthday" }, "y": 1996, "m": 8, "d": 28, "repeat": "yearly" }
+      ]
+    },
+    "niziu": {
+      "events": [
+        { "id": "debut", "title": { "ko": "니쥬 데뷔", "en": "NiziU debut" }, "y": 2020, "m": 12, "d": 2 }
+      ]
+    },
+    "niziu_mako": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "마코 생일", "en": "Mako's birthday" }, "y": 2001, "m": 4, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "niziu_rio": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리오 생일", "en": "Rio's birthday" }, "y": 2002, "m": 2, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "niziu_maya": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "마야 생일", "en": "Maya's birthday" }, "y": 2002, "m": 4, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "niziu_riku": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리쿠 생일", "en": "Riku's birthday" }, "y": 2002, "m": 10, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "niziu_ayaka": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "아야카 생일", "en": "Ayaka's birthday" }, "y": 2003, "m": 6, "d": 20, "repeat": "yearly" }
+      ]
+    },
+    "niziu_mayuka": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "마유카 생일", "en": "Mayuka's birthday" }, "y": 2003, "m": 11, "d": 13, "repeat": "yearly" }
+      ]
+    },
+    "niziu_rima": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "리마 생일", "en": "Rima's birthday" }, "y": 2004, "m": 3, "d": 26, "repeat": "yearly" }
+      ]
+    },
+    "niziu_miihi": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "미이히 생일", "en": "Miihi's birthday" }, "y": 2004, "m": 8, "d": 12, "repeat": "yearly" }
+      ]
+    },
+    "niziu_nina": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "니나 생일", "en": "Nina's birthday" }, "y": 2005, "m": 2, "d": 27, "repeat": "yearly" }
+      ]
+    },
+    "andteam": {
+      "events": [
+        { "id": "debut", "title": { "ko": "앤팀 데뷔", "en": "&TEAM debut" }, "y": 2022, "m": 12, "d": 7 },
+        { "id": "korea_debut", "title": { "ko": "앤팀 한국 데뷔", "en": "&TEAM Korean debut" }, "y": 2025, "m": 10, "d": 28 }
+      ]
+    },
+    "andteam_k": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "케이 생일", "en": "K's birthday" }, "y": 1997, "m": 10, "d": 21, "repeat": "yearly" }
+      ]
+    },
+    "andteam_fuma": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "후마 생일", "en": "Fuma's birthday" }, "y": 1998, "m": 6, "d": 29, "repeat": "yearly" }
+      ]
+    },
+    "andteam_nicholas": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "니콜라스 생일", "en": "Nicholas's birthday" }, "y": 2002, "m": 7, "d": 9, "repeat": "yearly" }
+      ]
+    },
+    "andteam_ej": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "의주 생일", "en": "EJ's birthday" }, "y": 2002, "m": 9, "d": 7, "repeat": "yearly" }
+      ]
+    },
+    "andteam_yuma": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "유마 생일", "en": "Yuma's birthday" }, "y": 2004, "m": 2, "d": 7, "repeat": "yearly" }
+      ]
+    },
+    "andteam_jo": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "조 생일", "en": "Jo's birthday" }, "y": 2004, "m": 7, "d": 8, "repeat": "yearly" }
+      ]
+    },
+    "andteam_harua": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "하루아 생일", "en": "Harua's birthday" }, "y": 2005, "m": 5, "d": 1, "repeat": "yearly" }
+      ]
+    },
+    "andteam_taki": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "타키 생일", "en": "Taki's birthday" }, "y": 2005, "m": 5, "d": 4, "repeat": "yearly" }
+      ]
+    },
+    "andteam_maki": {
+      "events": [
+        { "id": "birthday", "title": { "ko": "마키 생일", "en": "Maki's birthday" }, "y": 2006, "m": 2, "d": 17, "repeat": "yearly" }
+      ]
     }
   },
   "apps": {
@@ -1686,6 +1819,19 @@
     "com.offsong.exoquote": ["jjk"],
     "com.offsong.jungseok_wallpaper": ["zb1*"],
     "com.offsong.sohee_wallpaper": ["han_sohee"],
-    "com.offsong.omg_wallpaper": ["omg*"]
+    "com.offsong.omg_wallpaper": ["omg*"],
+    "com.offsong.btsquotes_jpn": ["scarlett"],
+    "com.offsong.chanwon_wallpaper": ["lcw"],
+    "com.offsong.niziu_wallpaper": ["niziu*"],
+    "com.offsong.dragon_wallpaper": ["gdragon"],
+    "com.offsong.cardcaptor_wallpaper": ["ccs"],
+    "com.offsong.randomquotes": ["blackpink_rose", "blackpink"],
+    "com.offsong.happy_frame": ["aespa_ningning", "aespa"],
+    "com.offsong.minhyun_wallpaper": ["andteam*"],
+    "com.offsong.pinkwallpaper": ["idle_yuqi", "idle"],
+    "com.offsong.themetodo3": ["itzy_yeji", "itzy"],
+    "com.offsong.enhypen_sunoo": ["enhypen_sunoo", "enhypen"],
+    "com.offsong.sonnaeun_wallpaper": ["son_naeun"],
+    "com.offsong.sejeong_wallpaper": ["kim_sejeong"]
   }
 }
