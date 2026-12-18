@@ -1891,7 +1891,13 @@
     "bravegirls_eunji": { "events": [{"id": "birthday", "title": {"ko": "은지 생일", "en": "Eunji's birthday"}, "y": 1992, "m": 7, "d": 19, "repeat": "yearly"}] },
     "bravegirls_yuna": { "events": [{"id": "birthday", "title": {"ko": "유나 생일", "en": "Yuna's birthday"}, "y": 1993, "m": 4, "d": 6, "repeat": "yearly"}] },
     "song_kang": { "events": [{"id": "birthday", "title": {"ko": "송강 생일", "en": "Song Kang's birthday"}, "y": 1994, "m": 4, "d": 23, "repeat": "yearly"}] },
-    "lee_minho": { "events": [{"id": "birthday", "title": {"ko": "이민호 생일", "en": "Lee Min-ho's birthday"}, "y": 1987, "m": 6, "d": 22, "repeat": "yearly"}] }
+    "lee_minho": { "events": [{"id": "birthday", "title": {"ko": "이민호 생일", "en": "Lee Min-ho's birthday"}, "y": 1987, "m": 6, "d": 22, "repeat": "yearly"}] },
+    "and2ble": { "events": [{"id": "debut", "title": {"ko": "앤더블 데뷔", "en": "AND2BLE debut"}, "y": 2026, "m": 5, "d": 26}] },
+    "and2ble_zhanghao": { "events": [{"id": "birthday", "title": {"ko": "장하오 생일", "en": "Zhang Hao's birthday"}, "y": 2000, "m": 7, "d": 25, "repeat": "yearly"}] },
+    "and2ble_seungeon": { "events": [{"id": "birthday", "title": {"ko": "유승언 생일", "en": "Yoo Seungeon's birthday"}, "y": 2004, "m": 1, "d": 2, "repeat": "yearly"}] },
+    "and2ble_ricky": { "events": [{"id": "birthday", "title": {"ko": "리키 생일", "en": "Ricky's birthday"}, "y": 2004, "m": 5, "d": 20, "repeat": "yearly"}] },
+    "and2ble_gyuvin": { "events": [{"id": "birthday", "title": {"ko": "김규빈 생일", "en": "Kim Gyuvin's birthday"}, "y": 2004, "m": 8, "d": 30, "repeat": "yearly"}] },
+    "and2ble_yujin": { "events": [{"id": "birthday", "title": {"ko": "한유진 생일", "en": "Han Yujin's birthday"}, "y": 2007, "m": 3, "d": 20, "repeat": "yearly"}] }
   },
   "apps": {
     "com.offsong.Eunoia_art": ["svt_joshua", "svt"],
@@ -2040,6 +2046,7 @@
     "com.offsong.bgirl_wallpaper": ["bravegirls*"],
     "com.offsong.minju_wallpaper": ["izone_minju"],
     "com.offsong.songkang_wallpaper": ["song_kang"],
-    "com.offsong.leeminho_wallpaper": ["lee_minho"]
+    "com.offsong.leeminho_wallpaper": ["lee_minho"],
+    "com.offsong.yellowwallpaper": ["and2ble*"]
   }
 }
