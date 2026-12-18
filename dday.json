@@ -1897,7 +1897,23 @@
     "and2ble_seungeon": { "events": [{"id": "birthday", "title": {"ko": "유승언 생일", "en": "Yoo Seungeon's birthday"}, "y": 2004, "m": 1, "d": 2, "repeat": "yearly"}] },
     "and2ble_ricky": { "events": [{"id": "birthday", "title": {"ko": "리키 생일", "en": "Ricky's birthday"}, "y": 2004, "m": 5, "d": 20, "repeat": "yearly"}] },
     "and2ble_gyuvin": { "events": [{"id": "birthday", "title": {"ko": "김규빈 생일", "en": "Kim Gyuvin's birthday"}, "y": 2004, "m": 8, "d": 30, "repeat": "yearly"}] },
-    "and2ble_yujin": { "events": [{"id": "birthday", "title": {"ko": "한유진 생일", "en": "Han Yujin's birthday"}, "y": 2007, "m": 3, "d": 20, "repeat": "yearly"}] }
+    "and2ble_yujin": { "events": [{"id": "birthday", "title": {"ko": "한유진 생일", "en": "Han Yujin's birthday"}, "y": 2007, "m": 3, "d": 20, "repeat": "yearly"}] },
+    "oneus": { "events": [{"id": "debut", "title": {"ko": "원어스 데뷔", "en": "ONEUS debut"}, "y": 2019, "m": 1, "d": 9}] },
+    "oneus_seoho": { "events": [{"id": "birthday", "title": {"ko": "서호 생일", "en": "Seoho's birthday"}, "y": 1996, "m": 6, "d": 7, "repeat": "yearly"}] },
+    "oneus_leedo": { "events": [{"id": "birthday", "title": {"ko": "이도 생일", "en": "Leedo's birthday"}, "y": 1997, "m": 7, "d": 26, "repeat": "yearly"}] },
+    "oneus_keonhee": { "events": [{"id": "birthday", "title": {"ko": "건희 생일", "en": "Keonhee's birthday"}, "y": 1998, "m": 6, "d": 27, "repeat": "yearly"}] },
+    "oneus_hwanwoong": { "events": [{"id": "birthday", "title": {"ko": "환웅 생일", "en": "Hwanwoong's birthday"}, "y": 1998, "m": 8, "d": 26, "repeat": "yearly"}] },
+    "oneus_xion": { "events": [{"id": "birthday", "title": {"ko": "시온 생일", "en": "Xion's birthday"}, "y": 2000, "m": 1, "d": 10, "repeat": "yearly"}] },
+    "cravity": { "events": [{"id": "debut", "title": {"ko": "크래비티 데뷔", "en": "CRAVITY debut"}, "y": 2020, "m": 4, "d": 14}] },
+    "cravity_serim": { "events": [{"id": "birthday", "title": {"ko": "세림 생일", "en": "Serim's birthday"}, "y": 1999, "m": 3, "d": 3, "repeat": "yearly"}] },
+    "cravity_allen": { "events": [{"id": "birthday", "title": {"ko": "앨런 생일", "en": "Allen's birthday"}, "y": 1999, "m": 4, "d": 26, "repeat": "yearly"}] },
+    "cravity_jungmo": { "events": [{"id": "birthday", "title": {"ko": "정모 생일", "en": "Jungmo's birthday"}, "y": 2000, "m": 2, "d": 5, "repeat": "yearly"}] },
+    "cravity_woobin": { "events": [{"id": "birthday", "title": {"ko": "우빈 생일", "en": "Woobin's birthday"}, "y": 2000, "m": 10, "d": 16, "repeat": "yearly"}] },
+    "cravity_wonjin": { "events": [{"id": "birthday", "title": {"ko": "원진 생일", "en": "Wonjin's birthday"}, "y": 2001, "m": 3, "d": 22, "repeat": "yearly"}] },
+    "cravity_minhee": { "events": [{"id": "birthday", "title": {"ko": "민희 생일", "en": "Minhee's birthday"}, "y": 2002, "m": 9, "d": 17, "repeat": "yearly"}] },
+    "cravity_hyeongjun": { "events": [{"id": "birthday", "title": {"ko": "형준 생일", "en": "Hyeongjun's birthday"}, "y": 2002, "m": 11, "d": 30, "repeat": "yearly"}] },
+    "cravity_taeyoung": { "events": [{"id": "birthday", "title": {"ko": "태영 생일", "en": "Taeyoung's birthday"}, "y": 2003, "m": 1, "d": 27, "repeat": "yearly"}] },
+    "cravity_seongmin": { "events": [{"id": "birthday", "title": {"ko": "성민 생일", "en": "Seongmin's birthday"}, "y": 2003, "m": 8, "d": 1, "repeat": "yearly"}] }
   },
   "apps": {
     "com.offsong.Eunoia_art": ["svt_joshua", "svt"],
@@ -2047,6 +2063,16 @@
     "com.offsong.minju_wallpaper": ["izone_minju"],
     "com.offsong.songkang_wallpaper": ["song_kang"],
     "com.offsong.leeminho_wallpaper": ["lee_minho"],
-    "com.offsong.yellowwallpaper": ["and2ble*"]
+    "com.offsong.yellowwallpaper": ["and2ble*"],
+    "com.offsong.pantagon_wallpaper": ["lsf_eunchae", "lsf"],
+    "com.offsong.blackwallpaper": ["idle_soyeon", "idle"],
+    "com.offsong.chamii_wallpaper": ["twice_jihyo", "twice"],
+    "com.offsong.gongyoo_wallpaper": ["svt_woozi", "svt"],
+    "com.offsong.superhero": ["svt_wonwoo", "svt"],
+    "com.offsong.themetodo1": ["svt_jeonghan", "svt"],
+    "com.offsong.enhypen_jake": ["enhypen_jake", "enhypen"],
+    "com.offsong.oneus_wallpaper": ["oneus*"],
+    "com.offsong.cravity_wallpaper": ["cravity*"],
+    "com.offsong.themetodo2": ["izone_eunbi"]
   }
 }
