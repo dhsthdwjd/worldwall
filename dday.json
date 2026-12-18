@@ -1883,7 +1883,15 @@
     "p1h_soul": { "events": [{"id": "birthday", "title": {"ko": "소울 생일", "en": "Soul's birthday"}, "y": 2005, "m": 2, "d": 1, "repeat": "yearly"}] },
     "p1h_jongseob": { "events": [{"id": "birthday", "title": {"ko": "종섭 생일", "en": "Jongseob's birthday"}, "y": 2005, "m": 11, "d": 19, "repeat": "yearly"}] },
     "cho_yihyun": { "events": [{"id": "birthday", "title": {"ko": "조이현 생일", "en": "Cho Yi-hyun's birthday"}, "y": 1999, "m": 12, "d": 8, "repeat": "yearly"}] },
-    "youngtak": { "events": [{"id": "birthday", "title": {"ko": "영탁 생일", "en": "Youngtak's birthday"}, "y": 1983, "m": 5, "d": 13, "repeat": "yearly"}] }
+    "youngtak": { "events": [{"id": "birthday", "title": {"ko": "영탁 생일", "en": "Youngtak's birthday"}, "y": 1983, "m": 5, "d": 13, "repeat": "yearly"}] },
+    "jang_minho": { "events": [{"id": "birthday", "title": {"ko": "장민호 생일", "en": "Jang Min-ho's birthday"}, "y": 1977, "m": 9, "d": 11, "repeat": "yearly"}] },
+    "bravegirls": { "events": [{"id": "debut", "title": {"ko": "브레이브걸스 데뷔", "en": "Brave Girls debut"}, "y": 2011, "m": 4, "d": 7}] },
+    "bravegirls_minyoung": { "events": [{"id": "birthday", "title": {"ko": "민영 생일", "en": "Minyoung's birthday"}, "y": 1990, "m": 9, "d": 12, "repeat": "yearly"}] },
+    "bravegirls_yujeong": { "events": [{"id": "birthday", "title": {"ko": "유정 생일", "en": "Yujeong's birthday"}, "y": 1991, "m": 5, "d": 2, "repeat": "yearly"}] },
+    "bravegirls_eunji": { "events": [{"id": "birthday", "title": {"ko": "은지 생일", "en": "Eunji's birthday"}, "y": 1992, "m": 7, "d": 19, "repeat": "yearly"}] },
+    "bravegirls_yuna": { "events": [{"id": "birthday", "title": {"ko": "유나 생일", "en": "Yuna's birthday"}, "y": 1993, "m": 4, "d": 6, "repeat": "yearly"}] },
+    "song_kang": { "events": [{"id": "birthday", "title": {"ko": "송강 생일", "en": "Song Kang's birthday"}, "y": 1994, "m": 4, "d": 23, "repeat": "yearly"}] },
+    "lee_minho": { "events": [{"id": "birthday", "title": {"ko": "이민호 생일", "en": "Lee Min-ho's birthday"}, "y": 1987, "m": 6, "d": 22, "repeat": "yearly"}] }
   },
   "apps": {
     "com.offsong.Eunoia_art": ["svt_joshua", "svt"],
@@ -2021,6 +2029,17 @@
     "com.offsong.JIMINQUOTE": ["ahof*"],
     "com.offsong.pm_wallpaper": ["p1h*"],
     "com.offsong.yihyun_wallpaper": ["cho_yihyun"],
-    "com.offsong.youngtak_wallpaper": ["youngtak"]
+    "com.offsong.youngtak_wallpaper": ["youngtak"],
+    "com.offsong.jr_wallpaper": ["twice_jeongyeon", "twice"],
+    "com.offsong.hyein_wallpaper": ["newjeans_hyein", "newjeans"],
+    "com.offsong.Hezkiah": ["lsf_sakura", "lsf"],
+    "com.offsong.btsquiz": ["jang_minho"],
+    "com.offsong.btsquotes_noads": ["svt_dk", "svt"],
+    "com.offsong.enhypen_jay": ["enhypen_jay", "enhypen"],
+    "com.offsong.Eunoia_love": ["zb1_hanbin", "zb1"],
+    "com.offsong.bgirl_wallpaper": ["bravegirls*"],
+    "com.offsong.minju_wallpaper": ["izone_minju"],
+    "com.offsong.songkang_wallpaper": ["song_kang"],
+    "com.offsong.leeminho_wallpaper": ["lee_minho"]
   }
 }
