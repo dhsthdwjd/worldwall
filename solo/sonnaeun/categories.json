@@ -1,9 +1,16 @@
 [
 	{
-	    "name": "SON NA EUN",
+	    "name": "Son Naeun",
 	    "name_kor": "손나은",
 	    "preview1": "https://i.pinimg.com/474x/f3/99/41/f399411f55b3c7a0a75e21622439e5d5.jpg",
 	    "preview2": "https://i.pinimg.com/474x/2b/e0/dc/2be0dcc16af7b34e5919f0626dfa3d37.jpg",
 	    "preview3": "https://i.pinimg.com/474x/8a/68/e8/8a68e8a8a742bba826efed42e2e4bf30.jpg"
-	  }
+	  },
+  	{
+  	    "name": "icon",
+  	    "name_kor": "아이콘",
+  	    "preview1": "https://i.pinimg.com/474x/b6/84/b6/b684b61196a8f5a3c7d4814814974af5.jpg",
+  	    "preview2": "https://i.pinimg.com/474x/66/5e/08/665e08cd845f07dd5459f37a10d7d05a.jpg",
+  	    "preview3": "https://i.pinimg.com/474x/64/72/c4/6472c40b288a95f45ab04a742ca78b7c.jpg"
+  	  }
 ]
